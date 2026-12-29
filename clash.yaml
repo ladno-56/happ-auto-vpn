@@ -393,6 +393,13 @@ proxies:
   skip-cert-verify: true
   sni: qq.edgeo.site
   type: hysteria2
+- name: KR 🇰🇷 | @Raydikalx | 252DA8
+  password: f6207505171a5f7e7cb36ae9
+  port: 443
+  server: 158.180.78.108
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
 - name: FR 🇫🇷 | @Raydikalx | AA0B34
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
@@ -462,15 +469,6 @@ proxies:
   server: 222.167.212.82
   skip-cert-verify: true
   sni: hopp-legend-se.roxa.org
-  type: hysteria2
-- name: NL 🇳🇱 | @Raydikalx | 2A0A72
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-  password: HowdyHysteria2023w0W
-  port: 8443
-  server: 51.15.19.206
-  skip-cert-verify: true
-  sni: hysteria.udpgw.com
   type: hysteria2
 - name: NL 🇳🇱 | @Raydikalx | E8031B
   obfs: salamander
@@ -546,6 +544,15 @@ proxies:
   password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
   port: 47751
   server: 172.239.237.61
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  type: hysteria2
+- name: NL 🇳🇱 | @Raydikalx | 8234CD
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.239.247.105
   skip-cert-verify: true
   sni: api.push.apple.com
   type: hysteria2
@@ -630,12 +637,6 @@ proxies:
   port: 443
   server: 130.49.161.70
   sni: hy2.aspidnet.xyz
-  type: hysteria2
-- name: JP 🇯🇵 | @Raydikalx | FF4D1B
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
-  skip-cert-verify: true
   type: hysteria2
 - name: NL 🇳🇱 | @Raydikalx | B5BE82
   password: s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z
@@ -1067,13 +1068,6 @@ proxies:
   server: 138.124.90.40
   type: ss
   udp: true
-- cipher: 2022-blake3-aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | E1ED10
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  port: 14384
-  server: 129.150.59.74
-  type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: FR 🇫🇷 | @Raydikalx | F8C657
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
@@ -1457,76 +1451,6 @@ proxies:
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.169.3
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 75BF25
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.254.174.203
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 0648FD
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 63.178.20.224
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 4022C7
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.106.54
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | BBBC21
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.110.41
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 35C1DC
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.115.219
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 8A5C09
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.118.36
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 3AD18F
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.119.127
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 63BDB4
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.119.13
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 47C493
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.65.214
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 922306
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.72.224
   type: ss
   udp: true
 - cipher: 2022-blake3-chacha20-poly1305
@@ -1935,62 +1859,6 @@ proxies:
   server: 54.195.167.96
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | 0A0811
-  password: VuOgWqU2a8Ew0W8VwTVzXC/gevVkZKdzHxXmEnfrC4Y=
-  port: 443
-  server: 54.195.132.67
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | 4184EE
-  password: WpKc4SE5TBuat1T8P+CXXyU9a8hDii+6LzyvoSt1x4M=
-  port: 443
-  server: 3.250.129.76
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | 136EB0
-  password: wZz7goSzOWaLvfTMtXcfkCmsXpRJA60yl6Reo8UzKMo=
-  port: 443
-  server: 108.129.170.145
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | FBDDA9
-  password: X21u40kBD4mgN2RxCnWiLr1iNGpHRC+pXYtEvGsJZgg=
-  port: 443
-  server: 52.213.84.75
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | 85100A
-  password: X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=
-  port: 443
-  server: 34.241.106.94
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | 00232C
-  password: y9RqGlm3DxwvmFxl+wmbCcCkxdN6gnFU7RNd02+u3rs=
-  port: 443
-  server: 34.242.86.74
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | E5FC4F
-  password: yRGJhwkMAih3lc4UqrPrEx5tLx6FGGHRXyvQy3Vc+PM=
-  port: 443
-  server: 108.132.9.181
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: IE 🇮🇪 | @Raydikalx | B7CC3E
-  password: Z8yy3mrTNggga+EFt6YONkom0phLrgz3AO5EYBilQI8=
-  port: 443
-  server: 18.203.221.205
-  type: ss
-  udp: true
 - cipher: aes-128-cfb
   name: NL 🇳🇱 | @Raydikalx | BA4344
   password: shadowsocks
@@ -2174,17 +2042,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 41974C
+  name: JP 🇯🇵 | @Raydikalx | 2671D7
   password: '123456'
   port: 5555
-  server: 47.74.27.11
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 897FE2
-  password: '123456'
-  port: 5555
-  server: 47.74.40.77
+  server: 47.74.41.139
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -2202,31 +2063,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | F666C6
-  password: '123456'
-  port: 5555
-  server: 47.91.16.50
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | D9A12C
   password: '123456'
   port: 5555
   server: 47.91.18.202
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | D68081
-  password: '123456'
-  port: 5555
-  server: 47.91.2.13
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | DD482C
-  password: '123456'
-  port: 5555
-  server: 47.91.31.150
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -2237,38 +2077,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 220E71
-  password: '123456'
-  port: 5555
-  server: 8.209.196.11
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2E5748
-  password: '123456'
-  port: 5555
-  server: 8.209.197.190
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | A6BF46
-  password: '123456'
-  port: 5555
-  server: 8.209.198.176
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | 3BCB69
   password: '123456'
   port: 5555
   server: 8.209.221.90
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | C34866
-  password: '123456'
-  port: 5555
-  server: 8.209.236.164
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -2293,13 +2105,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 12CA47
-  password: '123456'
-  port: 5555
-  server: 8.211.129.80
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | 80E313
   password: '123456'
   port: 5555
@@ -2307,31 +2112,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 89A2A2
-  password: '123456'
-  port: 5555
-  server: 8.211.131.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | EE41A8
-  password: '123456'
-  port: 5555
-  server: 8.211.154.126
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | B3A7A1
   password: '123456'
   port: 5555
   server: 8.211.174.60
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 1EF7F1
-  password: '123456'
-  port: 5555
-  server: 8.216.0.168
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -2433,13 +2217,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | F554AD
-  password: '123456'
-  port: 5555
-  server: 8.216.18.173
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | 43302E
   password: '123456'
   port: 5555
@@ -2458,13 +2235,6 @@ proxies:
   password: '123456'
   port: 5555
   server: 8.216.4.146
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 715FDC
-  password: '123456'
-  port: 5555
-  server: 8.216.5.230
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -2503,13 +2273,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E81DC0
-  password: '123456'
-  port: 5555
-  server: 8.216.7.48
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | 6A3E30
   password: '123456'
   port: 5555
@@ -2542,6 +2305,34 @@ proxies:
   password: '123456'
   port: 5555
   server: 8.216.9.154
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 0A4EFE
+  password: '123456'
+  port: 5555
+  server: 8.216.9.15
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2EC390
+  password: '123456'
+  port: 5555
+  server: 8.216.9.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 78F51C
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 389011
+  password: '123456'
+  port: 5555
+  server: 8.216.9.41
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -2916,34 +2707,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ZA 🇿🇦 | @Raydikalx | 7A77FD
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 102.209.116.7
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | DCC010
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 103.14.27.111
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | EA148D
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 103.14.27.185
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | AF21D3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 103.14.27.207
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: BR 🇧🇷 | @Raydikalx | C34A6E
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -2965,31 +2728,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | 1AEB89
+  name: FI 🇫🇮 | @Raydikalx | 6337D2
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 103.88.232.253
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | 2B9457
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 103.88.232.55
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | EAC2E0
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 103.88.233.156
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FI 🇫🇮 | @Raydikalx | 0D3D32
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 107.149.35.18
+  server: 107.149.35.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3175,76 +2917,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 466D05
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 139.64.165.125
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | F56379
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 139.64.165.174
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 5F23A3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 139.64.165.217
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 60D8C1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 139.64.165.238
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 3A4F69
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 139.64.165.6
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 0C7DA8
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 2200EE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.26
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | 7D0462
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.34
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | F909EF
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.42
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US 🇺🇸 | @Raydikalx | D9FCED
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 140.150.199.50
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: KR 🇰🇷 | @Raydikalx | 024A12
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -3298,13 +2970,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 142.202.51.94
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: UA 🇺🇦 | @Raydikalx | 60F3CD
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 143.244.46.241
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3413,10 +3078,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 884F25
+  name: JP 🇯🇵 | @Raydikalx | F54808
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.106.69
+  server: 149.88.103.207
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3441,27 +3106,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 25893E
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.79
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | B02874
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.80
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 87D909
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.83
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: SG 🇸🇬 | @Raydikalx | 8064EC
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -3476,20 +3120,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 28069C
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.42
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | BAC0A5
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.43
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: SG 🇸🇬 | @Raydikalx | E05C49
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -3501,20 +3131,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.49
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | B6FAD8
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.50
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 6B8498
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.53
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3536,13 +3152,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.29
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NZ 🇳🇿 | @Raydikalx | 112D94
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.241.36.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3651,27 +3260,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: BR 🇧🇷 | @Raydikalx | 4FC9C4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.115.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: IE 🇮🇪 | @Raydikalx | AC2D6E
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.149.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: IE 🇮🇪 | @Raydikalx | A7EE46
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.149.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: HK 🇭🇰 | @Raydikalx | A1A1F0
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -3763,13 +3351,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: SE 🇸🇪 | @Raydikalx | 5916F2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.72
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: SE 🇸🇪 | @Raydikalx | 8890FC
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -3830,13 +3411,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 154.47.19.45
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: IN 🇮🇳 | @Raydikalx | 3D62B9
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.141.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3924,31 +3498,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: EE 🇪🇪 | @Raydikalx | 679269
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.197.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: LU 🇱🇺 | @Raydikalx | 99AE26
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.198.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: LU 🇱🇺 | @Raydikalx | 114C3C
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.198.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: IS 🇮🇸 | @Raydikalx | 95BA77
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.199.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3963,6 +3516,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.247.197.93
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | F92BBA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.247.233.85
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3984,6 +3544,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 162.19.82.57
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | E4117E
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4106,13 +3673,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: IL 🇮🇱 | @Raydikalx | E4E584
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.150.248.97
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: RO 🇷🇴 | @Raydikalx | 621A50
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -4124,13 +3684,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | EEF269
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.146
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4155,24 +3708,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | 5BA8F6
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.248
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: FR 🇫🇷 | @Raydikalx | 632DFF
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.37
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | DE84BC
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.49
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4225,76 +3764,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | ADE81A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.19
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | 2EA18C
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.209
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | D1D0FF
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.21
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | 6D5E54
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.225
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | C3FB44
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.252
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | F01E99
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.190.64
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | A2A9ED
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.192.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | 93A28A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.192.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | F5B325
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.194.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: GB 🇬🇧 | @Raydikalx | 9DC647
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.194.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: SG 🇸🇬 | @Raydikalx | B8B2A2
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -4320,13 +3789,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.83.150.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 2E8275
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.83.209.117
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4365,13 +3827,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 822CF6
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.83.209.45
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: CH 🇨🇭 | @Raydikalx | 749FD6
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -4383,13 +3838,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.83.209.81
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | CBA2D1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.83.209.90
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4411,34 +3859,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.92.58.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | C91304
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | 6DD939
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.45
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | 99FE95
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.54
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | 6F48D4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4631,20 +4051,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | D16127
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.91.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | D5D168
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.91.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: CH 🇨🇭 | @Raydikalx | 763B1C
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -4656,13 +4062,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.213.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: UA 🇺🇦 | @Raydikalx | 19AF12
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.94.237.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -4771,13 +4170,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: TJ 🇹🇯 | @Raydikalx | 917366
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.241.190.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: TJ 🇹🇯 | @Raydikalx | 1CB107
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -4803,13 +4195,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.110
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: IT 🇮🇹 | @Raydikalx | B008EC
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.117
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5065,6 +4450,13 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: NL 🇳🇱 | @Raydikalx | AFF461
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.212.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: NL 🇳🇱 | @Raydikalx | C9693C
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5076,13 +4468,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 217.217.212.36
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | A3E60B
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 217.217.212.45
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5104,13 +4489,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 217.79.119.67
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | A15C39
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.101
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5219,13 +4597,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | EFE3BC
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.111.114.86
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: Global 🌐 | @Raydikalx | FFCDE7
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5272,13 +4643,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 78.105.114.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CO 🇨🇴 | @Raydikalx | 3162DE
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 78.105.114.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5373,27 +4737,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 84F5F0
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.83
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 7516E7
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.89
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 38106B
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.90
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: IL 🇮🇱 | @Raydikalx | 27335F
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5436,55 +4779,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | 796F79
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.111
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | D4C931
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.154
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | C05FA0
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.194
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | 48543F
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.218
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | 6EC9C4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.226
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | B5DC74
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.234
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | 958E08
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.242
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: BE 🇧🇪 | @Raydikalx | C495AB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5496,13 +4790,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.152.192.39
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | 856119
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.53
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5520,20 +4807,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: BE 🇧🇪 | @Raydikalx | 4D95FF
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.152.192.95
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: BG 🇧🇬 | @Raydikalx | E49E09
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.22.99.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: BG 🇧🇬 | @Raydikalx | BB4C98
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5541,10 +4814,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: NO 🇳🇴 | @Raydikalx | 3C0E8A
+  name: NL 🇳🇱 | @Raydikalx | 0B2553
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.40.51.18
+  server: 82.23.165.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5552,6 +4825,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.47.142.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: HR 🇭🇷 | @Raydikalx | 863D1E
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.142.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5580,13 +4860,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 87.83.235.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: LT 🇱🇹 | @Raydikalx | F61107
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.86.208.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5625,48 +4898,6 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 7522A2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.203
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | EB8C6A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.204
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 0D3E02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.206
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 2DF90E
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.208
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 7A637F
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.210
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 939FEA
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 89.222.112.211
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: AR 🇦🇷 | @Raydikalx | 11F19C
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -5692,20 +4923,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CZ 🇨🇿 | @Raydikalx | 47EE93
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.146.124.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: LU 🇱🇺 | @Raydikalx | 9B4C2E
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 92.223.88.176
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5793,52 +5010,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | D57BF5
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.155.131.108
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 94D3F4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.155.131.135
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 153D0A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.155.131.144
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 779BD2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.155.131.153
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: NL 🇳🇱 | @Raydikalx | 7A310E
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.155.131.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: GR 🇬🇷 | @Raydikalx | F0309F
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: elenaaa.mosikharast.abrdns.com
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | D518A6
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: elenaaaa.mosikharast.abrdns.com
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -5884,31 +5059,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 7922B8
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-ch2531.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | A1BF9F
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-ch3158.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: Global 🌐 | @Raydikalx | CD401E
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-ch4971.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | 01C6F5
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-ch5510.shopingggg.ir
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -6087,13 +5241,6 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: SG 🇸🇬 | @Raydikalx | AB9918
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 13.212.57.108
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
   name: KR 🇰🇷 | @Raydikalx | 490957
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
@@ -6161,13 +5308,6 @@ proxies:
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   port: 8388
   server: 152.53.1.57
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: AT 🇦🇹 | @Raydikalx | 1BFE45
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: leviko-at8952.shopingggg.ir
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -6255,6 +5395,13 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
+  name: TR 🇹🇷 | @Raydikalx | 61176C
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  port: 4050
+  server: 206.1.96.242
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
   name: IR 🇮🇷 | @Raydikalx | 143977
   password: HIFnHTBsp-idGXwox6ywca20TZ0QN04u
   port: 2095
@@ -6322,13 +5469,6 @@ proxies:
   password: pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa
   port: 20700
   server: 109.122.251.86
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: CA 🇨🇦 | @Raydikalx | 5A302E
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -6788,67 +5928,6 @@ proxies:
   server: 188.114.97.6
   type: trojan
   udp: true
-- name: CA 🇨🇦 | @Raydikalx | 668CCB
-  network: ws
-  password: humanity
-  port: 443
-  server: 188.114.97.6
-  sni: www.calmloud.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.calmloud.com
-    path: /assignment
-- name: CA 🇨🇦 | @Raydikalx | CCD0F3
-  network: ws
-  password: humanity
-  port: 443
-  server: 188.114.97.6
-  sni: www.calmlunch.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.calmlunch.com
-    path: /assignment
-- name: CA 🇨🇦 | @Raydikalx | E8E89B
-  network: ws
-  password: humanity
-  port: 443
-  server: 188.114.97.6
-  sni: www.pleadcourt.org
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.pleadcourt.org
-    path: /assignment
-- client-fingerprint: chrome
-  name: CA 🇨🇦 | @Raydikalx | 999EB2
-  network: ws
-  password: humanity
-  port: 443
-  server: 188.114.97.6
-  sni: www.trusteeforward.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.trusteeforward.com
-    path: /assignment
-- name: CA 🇨🇦 | @Raydikalx | AF86F8
-  network: ws
-  password: humanity
-  port: 443
-  server: 188.114.97.6
-  sni: www.volumeroot.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.volumeroot.com
-    path: /assignment
 - client-fingerprint: chrome
   name: Global 🌐 | @Raydikalx | EA71E5
   network: ws
@@ -6862,45 +5941,6 @@ proxies:
     headers:
       Host: www.calmlunch.com
     path: /assignment
-- client-fingerprint: chrome
-  name: CA 🇨🇦 | @Raydikalx | 2FA295
-  network: ws
-  password: mitivpn
-  port: 443
-  server: 188.114.97.6
-  sni: d-e.mitivpn.in.net
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: d-e.mitivpn.in.net
-    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/--@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
-- client-fingerprint: chrome
-  name: CA 🇨🇦 | @Raydikalx | 460DC2
-  network: ws
-  password: mitivpn
-  port: 443
-  server: 188.114.97.6
-  sni: de.mitivpn.in.net
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: de.mitivpn.in.net
-    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/--@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
-- client-fingerprint: chrome
-  name: CA 🇨🇦 | @Raydikalx | 2B114C
-  network: ws
-  password: mitivpn
-  port: 443
-  server: 188.114.97.6
-  sni: global.fastly.com.mitivpn-a.site
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: sdasdfgv.global.ssl.fastly.net.mitivpn-a.site
-    path: /?mitivpn
 - client-fingerprint: chrome
   name: HK 🇭🇰 | @Raydikalx | B9F74E
   network: ws
@@ -8046,6 +7086,21 @@ proxies:
     host: v2kingshop.cfd
     mode: auto
     path: /stream
+- encryption: mlkem768x25519plus.random.0rtt.LZtVxZRxUiEPkbQ5tXJTVUYUABQka-CWjjusyxohnPJTbuscsIQ9IVcpW6IDnvGi5YUa6Hwabydb1zSkK0O8WHGoBhOnJ8oA-CsB3OVztTEb8vOniGB2VjUVcJTK34mlIjQUUhARwlRH8xYP8vqNQ3TL53unFPhqQWSOIoG08nyZS9YKdaEkLAR2ipRohqogpGc9QfTM3QtQM2GePaKDo1EGxJJqMERK-1HPxYR23TxIMgskkfZO1-TGWoEP90fJS0COZ_Owo9i0nmJtdJB62lKbAdg-kaIn_2KLzbg5-hIGaSg6SAKlVYRmfCcbPQZFJGCzj5Ee20a7hmO6TvwgSFour5lU8nJKxfeOI9OTc2yxRHwDPrBEHaJPi1ZeUra9ucKU3Qi6uQqSpkqoxdWIphln1RNmaIeX3xSfhZyvWLVFCXXEeBsNeqEl2now-koCJeGTrWYdVnUhfQXDBhISyhoU1MCZBVQMsdk16WleeDynZWgZQ0gx2Jk2ADHM1jK_cQK-dndqdzsCIrcWI3EOD-ymBsoxNSrJ9AFK7nxqqKoUAjOVyQMlJ4x3yzR6B-QjHapbM6Y8KuuuaLvPBAuR6lxj7Ooj6aVqfgGXiWKyYSMmoqEb9UFOeVq0IfBCe5gh2_S2XxCMZvlojTertLqO0KMX8_wxonwf3Lpbp1A87eoTWzJVjJlV_CZ4YKdl8LRiUcZY23RGHFgjsiCBiNSp_8KhNDhNuAmCxHa5aiYpiTCzNZonLFJf-AMM1QMfZVGbcfcAkNwBdwhBlnerltOcesWHlVdnPDK3AtpVxlGs-8hT_NhAIeB49Wii7AiFrKBKNAis1jbCwKC5maJequN8DtUqBUBmhls1uYmkJse8nRgmhLaYSnqoj6hShlUR0lskK3TErMs7_FSUWNPOodei5cotNkFt-zmEHbKNbKJ_LNQ3sgxChQVNNBO-97JmduNaWwyFGEcpwDIot1iPhDYMIyQaCLSZ_eRZNUK75sORNcI5aKFIcXXONhCVh7df3ZVJbXHAY6Z0B6uV5FjFquceSGycyoVdknAsCbp5bGSz5UBVd2SUmaZ0OpcrXXRe4xA6DKp-gOO1A6FK7OdA3zgGsVVsc_QPp6JPWvF0UhO8X0AhKAh-CoG5lmxa3lIPIZVWMyNABZM-FIareAU19kh9nmtlieFcY_ABgTuHeiE8g9uXGbBJ4uekE8kb95WJVyFVISc2bpObc-w9TeisJgwHtQQYVCFdVqFUKcXDEDkyRTxD5fCAsrJ1AIQRDHJ9KRCC3_Ed2uk7CAGezHIClLcH0Wcazzl5kMRQ0onPVSxtMrqLuhZD8ZYdRnJTmFYVMcUc6IpQK4wfGtOO45EwPGZQOOMIAJ2JKRIJW-VODjdlthYKGIN-REGdvFunPEnL-CMD0RC7hZKyFLxLSmhFB0Q6hzVosbtwPPQWcBHETaMgywJ7FbOUaXV3rVqoiSu_BVhEY6GTPmIesvYkILkWOMB7U8bAiliMomYr5OAPfYvPIuiC47iLi5wJxGCqT_JbMsksKJoDufbrgZaseArnOS2ttXczgvWVrYjMj7-wZfgxPXU
+  name: SG 🇸🇬 | @Raydikalx | 417B0D
+  network: xhttp
+  port: 443
+  server: cpxaz1.azangooo.ir
+  servername: decdn3.gymyoga.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
+  xhttp-opts:
+    host: decdn3.gymyoga.ir
+    mode: auto
+    path: /assets/cdn/b8Rt5nWe1Zh6/stream
+    x-padding-bytes: 40-400
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: RU 🇷🇺 | @Raydikalx | B31902
@@ -9108,32 +8163,6 @@ proxies:
   type: vless
   udp: true
   uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-- name: IR 🇮🇷 | @Raydikalx | A4E05C
-  network: ws
-  port: 2086
-  server: 185.143.233.238
-  servername: parsi.parsi.sbs
-  tls: false
-  type: vless
-  udp: true
-  uuid: 1ee1f28d-4975-4d7c-95c7-76172c20eed5
-  ws-opts:
-    headers:
-      Host: parsi.parsi.sbs
-    path: /
-- name: IR 🇮🇷 | @Raydikalx | 2736FB
-  network: ws
-  port: 2086
-  server: 185.143.234.238
-  servername: parsi.parsi.sbs
-  tls: false
-  type: vless
-  udp: true
-  uuid: 1ee1f28d-4975-4d7c-95c7-76172c20eed5
-  ws-opts:
-    headers:
-      Host: parsi.parsi.sbs
-    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: VN 🇻🇳 | @Raydikalx | 976C26
@@ -9149,20 +8178,6 @@ proxies:
   type: vless
   udp: true
   uuid: 1f0815cc-b9e7-4511-ad27-c01c73fcbf91
-- client-fingerprint: chrome
-  name: IR 🇮🇷 | @Raydikalx | 36FBB6
-  network: tcp
-  port: 2626
-  reality-opts:
-    public-key: lerODwIFM0FeqzdJFm4vkdk53URnpufR0FkvXC5lk2Q
-    short-id: 3fc755bdf870ee1f
-    support-x25519mlkem768: true
-  server: ir.lnternet.top
-  servername: play.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1f1257a4-2e6f-4686-b0c1-75301d25ec84
 - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
   http-opts:
     headers:
@@ -9180,20 +8195,6 @@ proxies:
   type: vless
   udp: true
   uuid: 1f34b473-d499-486b-ab48-a8eb31c9b03f
-- client-fingerprint: chrome
-  name: IR 🇮🇷 | @Raydikalx | D50369
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ
-    short-id: 39b301abbc615e74
-    support-x25519mlkem768: true
-  server: dl.tak2.uploadeliasiran03.ir
-  servername: play.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1f8faed3-6c0e-423b-84fa-0c8a0e3ca9b7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: Global 🌐 | @Raydikalx | 535759
@@ -9326,34 +8327,6 @@ proxies:
   udp: true
   uuid: 21d0929a-ba27-4822-9b50-bda9ee54a494
 - client-fingerprint: chrome
-  name: IR 🇮🇷 | @Raydikalx | 841547
-  network: xhttp
-  port: 2053
-  server: tun.pannexo.ir
-  servername: tun2.pannexo.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21d557b8-36cd-4e5b-983f-e94e933001a3
-  xhttp-opts:
-    host: tun2.pannexo.ir
-    mode: auto
-    path: /
-- client-fingerprint: chrome
-  name: IR 🇮🇷 | @Raydikalx | BB5824
-  network: xhttp
-  port: 8181
-  server: tun.pannexo.ir
-  servername: tun2.pannexo.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21d557b8-36cd-4e5b-983f-e94e933001a3
-  xhttp-opts:
-    host: tun2.pannexo.ir
-    mode: auto
-    path: /
-- client-fingerprint: chrome
   name: FI 🇫🇮 | @Raydikalx | 1DC5B5
   network: tcp
   port: 443
@@ -9368,21 +8341,6 @@ proxies:
   udp: true
   uuid: 22199ed8-5f22-4906-9917-67e3609d8776
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IR 🇮🇷 | @Raydikalx | 185E1F
-  network: tcp
-  port: 8080
-  reality-opts:
-    public-key: MMlg5Ub-KGnEj6Aj9EAqPPFJHihgPvTvCevCHwoLNko
-    short-id: 416bf6228f312a0d
-    support-x25519mlkem768: true
-  server: meli1.lucypro.ir
-  servername: tgju.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2230f8a3-0bd7-4c66-b511-63330ccd0baa
-- client-fingerprint: chrome
   name: FI 🇫🇮 | @Raydikalx | B51AAA
   network: tcp
   port: 43
@@ -9392,31 +8350,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2244dc4a-da3e-4341-91b0-97eb62bab181
-- encryption: mlkem768x25519plus.native.0rtt.li7xfZhY7UQVsGphqbA7VwHwuOW8dy3_xiS9smlBqBk
-  name: IR 🇮🇷 | @Raydikalx | 090CF4
-  network: tcp
-  port: 26139
-  server: 194.39.254.187
-  tls: false
-  type: vless
-  udp: true
-  uuid: 224b6f1d-e37b-4c84-81ff-b7aac516e00b
-- http-opts:
-    headers:
-      Host:
-      - apple.com
-    method: GET
-    path:
-    - /
-  name: IR 🇮🇷 | @Raydikalx | DC480A
-  network: http
-  port: 26131
-  server: 91.108.145.231
-  servername: apple.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 224b6f1d-e37b-4c84-81ff-b7aac516e00b
 - name: Global 🌐 | @Raydikalx | 6200E5
   network: xhttp
   port: 2052
@@ -9430,34 +8363,6 @@ proxies:
     host: s1.nakosgol.com
     mode: auto
     path: /pabloping
-- name: Global 🌐 | @Raydikalx | C9DCC7
-  network: xhttp
-  port: 2052
-  server: a.pabloping.cloud
-  servername: s5.nakosgol.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 2271c50f-ac7a-4d7f-8b04-64085b0daa56
-  xhttp-opts:
-    host: s5.nakosgol.com
-    mode: auto
-    path: /pabloping/?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI
-- client-fingerprint: chrome
-  name: IR 🇮🇷 | @Raydikalx | D97BD3
-  network: xhttp
-  port: 2087
-  server: s2.zynetraq.ir
-  servername: s2.zynetraq.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 22c6684b-cd4f-4c8e-62e3-a17fc698471f
-  xhttp-opts:
-    host: s2.zynetraq.ir
-    mode: auto
-    path: /BetForward
-    x-padding-bytes: 100-1000
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: FI 🇫🇮 | @Raydikalx | 343B11
@@ -9473,17 +8378,6 @@ proxies:
   type: vless
   udp: true
   uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-- grpc-opts:
-    grpc-service-name: '@iTV2RAY'
-  name: Global 🌐 | @Raydikalx | A9DB48
-  network: grpc
-  port: 2087
-  server: mci-itv2ray.ddns.net
-  servername: tm.iTV2RAY.fun
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2303c25e-0359-4772-d730-fbf2d34bc9c2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: RU 🇷🇺 | @Raydikalx | 91CEC1
@@ -9734,20 +8628,6 @@ proxies:
     headers:
       Host: cp.xelzano.ir
     path: /
-- client-fingerprint: chrome
-  name: Global 🌐 | @Raydikalx | B3931D
-  network: ws
-  port: 2083
-  server: ip.shakhle.ir
-  servername: ipv4.yasharteam.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 260f19e2-41c2-4f0c-870f-ab7e28e72ef6
-  ws-opts:
-    headers:
-      Host: ipv4.yasharteam.com
-    path: /
 - encryption: mlkem768x25519plus.native.0rtt.HQ6DZRzyPiVXza0nTzKZBNKSWvx-JTVZjp10FqHnaGY
   name: TR 🇹🇷 | @Raydikalx | 9A14A9
   network: tcp
@@ -9784,15 +8664,18 @@ proxies:
   xhttp-opts:
     host: 267ace9f.ferrin.uk
     path: /
-- name: KR 🇰🇷 | @Raydikalx | 6913F7
+- name: KR 🇰🇷 | @Raydikalx | E3B6CD
   network: ws
   port: 25555
   server: 152.69.226.63
+  servername: 152.69.226.63
   tls: false
   type: vless
   udp: true
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
+    headers:
+      Host: 152.69.226.63
     path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -9999,16 +8882,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-- name: RU 🇷🇺 | @Raydikalx | 5BFA83
-  network: ws
-  port: 2200
-  server: 212.67.9.113
-  tls: false
-  type: vless
-  udp: true
-  uuid: 2aa7f4b1-e859-46d0-b8ac-8587811ab7b1
-  ws-opts:
-    path: /v1
 - name: LV 🇱🇻 | @Raydikalx | 4230E0
   network: ws
   port: 443
@@ -10022,21 +8895,6 @@ proxies:
     headers:
       Host: lv.bloody-vpn.fun
     path: /vpn
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | F9CF54
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 45.128.78.6
-  servername: sellflow.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2ae1bbd2-dd81-4737-bbec-6a8c1c74e8f1
 - client-fingerprint: chrome
   name: UA 🇺🇦 | @Raydikalx | ED45F0
   network: xhttp
@@ -10073,46 +8931,6 @@ proxies:
   uuid: 2bb8b13c-b3f0-2552-da05-d0929bfb36db
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | BD8123
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8
-    short-id: 546e8403f5ba85cc
-    support-x25519mlkem768: true
-  server: 2.26.89.92
-  servername: assets-sh-1.worlds-aii-agents.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2c6a3a26-6971-4011-8f09-3caa3338d775
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | D6127A
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: dHi5I5cJwSA87A6dOgt5opttqpXudUDt1tg3JX98tE8
-    short-id: 546e8403f5ba85cc
-    support-x25519mlkem768: true
-  server: app-sh-1.worlds-aii-agents.com
-  servername: assets-sh-1.worlds-aii-agents.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2c6a3a26-6971-4011-8f09-3caa3338d775
-- name: RU 🇷🇺 | @Raydikalx | CCA868
-  network: ws
-  port: 4100
-  server: 201.24.49.69
-  tls: false
-  type: vless
-  udp: true
-  uuid: 2cd5f052-6455-4153-b7d3-0545184dc64c
-  ws-opts:
-    path: /v1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: SG 🇸🇬 | @Raydikalx | 6B7057
   network: tcp
   port: 19825
@@ -10141,20 +8959,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2d96d4d6-a276-4ab5-9f20-8dc5cbf6e902
-- name: Global 🌐 | @Raydikalx | 04D646
-  network: xhttp
-  port: 53421
-  server: fast.mo-chephosting.ir
-  servername: cafeariel.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 2dbf38e2-a0bc-4c65-8899-678818878bf4
-  xhttp-opts:
-    host: cafeariel.ir
-    mode: auto
-    path: /
-    x-padding-bytes: 100-1000
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: SE 🇸🇪 | @Raydikalx | 9B2D09
@@ -10170,54 +8974,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2dd2e138-35d3-4433-9960-61b78283cac9
-- name: Global 🌐 | @Raydikalx | 0CDA1B
-  network: ws
-  port: 2052
-  server: 6.call-me-seyed.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 2e409cdc-d0c9-4fc0-b285-9371034b8002
-  ws-opts:
-    path: /
-- name: Global 🌐 | @Raydikalx | AD7D0E
-  network: ws
-  port: 80
-  server: azarakhshproxy.fast.hosting-ip.com
-  servername: lookivpn3.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 2e834c8c-2b4d-4cc5-9725-23ed738b4333
-  ws-opts:
-    headers:
-      Host: lookivpn3.ir
-    path: /?ed=2048
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | EA02DD
-  network: tcp
-  port: 443
-  server: 93.77.188.102
-  servername: wde5.whitedeu.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2eb1e3e2-34b9-4ca8-864f-9fada68d6c81
-- client-fingerprint: chrome
-  name: Global 🌐 | @Raydikalx | B1A462
-  network: tcp
-  port: 30940
-  reality-opts:
-    public-key: pu8u1rdI0UHQfAppyMwbKmKQjTIS0HXmGNUG3UzEdy0
-    short-id: d9cc6f4a
-    support-x25519mlkem768: true
-  server: docs.asasin4.ir
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2eb8223c-1392-4e4a-ad75-d61a88e1b490
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: fi-grpc-test
@@ -10230,21 +8986,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2edfd299-fd54-4056-9d79-3c99f19bdae1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Global 🌐 | @Raydikalx | 8F480A
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-    support-x25519mlkem768: true
-  server: caudal-reason.freevideochats.org
-  servername: gofuture.games
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f022658-d37b-40ed-bf63-34a33843a06b
 - grpc-opts:
     grpc-service-name: '@FUM_ai_bot'
   name: FI 🇫🇮 | @Raydikalx | 6822DF
@@ -10489,21 +9230,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2f35965a-9a9b-45fd-ba32-987296dfb6be
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | 602A8E
-  network: tcp
-  port: 39156
-  reality-opts:
-    public-key: -KBzt9ibCbViMEiRz52IkmCdOzH1FPK8rNcH7gtuYQ4
-    short-id: 692d9ed6155c3a47
-    support-x25519mlkem768: true
-  server: 153.80.254.28
-  servername: 271406t.us6.brisbyne.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f3bd0d8-8fbd-4ca6-881c-b47190bc7a4c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: EE 🇪🇪 | @Raydikalx | ACF3AC
@@ -10760,36 +9486,6 @@ proxies:
   udp: true
   uuid: 302c2e89-6f2d-4500-90ce-26d075c7e84f
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | 1944C9
-  network: tcp
-  port: 80
-  reality-opts:
-    public-key: ZbbyRodDnimzZxYMPkxNzJaQPQ14pgkZ0Pm1xEk1FAE
-    short-id: 94fe8b2415df7342
-    support-x25519mlkem768: true
-  server: 85.249.128.33
-  servername: xd1.nimbus.by
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3049b857-6869-401a-9e02-9b2b8e4562ff
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | 6D01DF
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WRCpRM5w6BgdgEcpezGM3j8X5N_vEEdAE1WAIJcpnVY
-    short-id: 607d81a7ac93f3d9
-    support-x25519mlkem768: true
-  server: 85.249.128.34
-  servername: xd2.nimbus.by
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3049b857-6869-401a-9e02-9b2b8e4562ff
-- client-fingerprint: chrome
   name: SG 🇸🇬 | @Raydikalx | D3F0F7
   network: ws
   port: 627
@@ -10953,16 +9649,6 @@ proxies:
   type: vless
   udp: true
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-- name: RU 🇷🇺 | @Raydikalx | 3C2856
-  network: ws
-  port: 4100
-  server: 201.24.49.53
-  tls: false
-  type: vless
-  udp: true
-  uuid: 33965d4f-f9bd-4437-8867-ed705b435518
-  ws-opts:
-    path: /v1
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: PL 🇵🇱 | @Raydikalx | 4D6625
@@ -11009,21 +9695,6 @@ proxies:
   udp: true
   uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
 - client-fingerprint: chrome
-  name: Global 🌐 | @Raydikalx | 0B3710
-  network: xhttp
-  port: 443
-  server: dey.lnmarketplace.net
-  servername: dey.lnmarketplace.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3536e1fa-0850-44d1-b123-925ce12476cf
-  xhttp-opts:
-    host: dey.lnmarketplace.net
-    mode: stream-one
-    no-grpc-header: true
-    path: /kavir
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK 🇭🇰 | @Raydikalx | 7234B8
   network: tcp
@@ -11051,7 +9722,7 @@ proxies:
   uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: SG 🇸🇬 | @Raydikalx | 49B649
+  name: SG 🇸🇬 | @Raydikalx | 9BF34E
   network: tcp
   port: 443
   server: of.interviewpig.xyz
@@ -11189,21 +9860,6 @@ proxies:
     short-id: ''
     support-x25519mlkem768: true
   server: 45.144.53.235
-  servername: gmb.khinikadze.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: Global 🌐 | @Raydikalx | EA7F02
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
-    short-id: ''
-    support-x25519mlkem768: true
-  server: gmb.khinikadze.com
   servername: gmb.khinikadze.com
   tls: true
   type: vless
@@ -11497,62 +10153,6 @@ proxies:
   type: vless
   udp: true
   uuid: 4345f99a-ecda-4272-8b99-f3898c85d4ae
-- client-fingerprint: firefox
-  name: FI 🇫🇮 | @Raydikalx | 312903
-  network: xhttp
-  port: 8010
-  server: 31.76.30.224
-  servername: fi1.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi1.detectivegame.world
-    mode: auto
-    path: /xh
-- client-fingerprint: chrome
-  name: FI 🇫🇮 | @Raydikalx | E73895
-  network: xhttp
-  port: 8010
-  server: 31.76.30.224
-  servername: fi1.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi1.detectivegame.world
-    mode: auto
-    path: /xh
-- client-fingerprint: chrome
-  name: FI 🇫🇮 | @Raydikalx | 168AAF
-  network: xhttp
-  port: 8010
-  server: 31.76.30.253
-  servername: fi2.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi2.detectivegame.world
-    mode: auto
-    path: /xh
-- client-fingerprint: chrome
-  name: FI 🇫🇮 | @Raydikalx | 503BC7
-  network: xhttp
-  port: 8010
-  server: fi1.detectivegame.world
-  servername: fi1.detectivegame.world
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: fi1.detectivegame.world
-    mode: auto
-    path: /xh
 - client-fingerprint: chrome
   name: ES 🇪🇸 | @Raydikalx | 25EB52
   network: xhttp
@@ -11661,17 +10261,6 @@ proxies:
     host: pimg.mycdn.me
     mode: auto
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET?ed=2048
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | AA64C8
-  network: tcp
-  port: 443
-  server: 157.180.81.207
-  servername: tcptlsdigikala.savfasf.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 44285ef8-77e0-4d48-a1fc-e5cf58898f87
 - name: AU 🇦🇺 | @Raydikalx | 1FBE4C
   network: ws
   port: 2087
@@ -11925,36 +10514,6 @@ proxies:
   uuid: 454431fc-71e2-42b1-b375-5b55dd06666a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | 6BC96D
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: FjcEZNQ8t5E4R04_11T6ghsOutdqwKKrelkuadakoQg
-    short-id: 18e4d2d21241
-    support-x25519mlkem768: true
-  server: 107.181.151.241
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 455cfdc6-9abf-4e40-863f-5ff6cc63457c
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | B1CC18
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-    support-x25519mlkem768: true
-  server: 164.5.225.111
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: PL 🇵🇱 | @Raydikalx | 7B6641
   network: tcp
   port: 443
@@ -12015,21 +10574,6 @@ proxies:
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | 2725B5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-    support-x25519mlkem768: true
-  server: 6eceedt.tr2.safetunn.shop
-  servername: 6eceedt.tr2.safetunn.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: HK 🇭🇰 | @Raydikalx | 5BAC92
   network: tcp
   port: 443
@@ -12074,21 +10618,6 @@ proxies:
   type: vless
   udp: true
   uuid: 4612258c-15e8-4459-a3b6-8b6571699c5f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | 24C901
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 170.168.4.52
-  servername: finl11.ali-bard.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4643976f-85fa-40cf-9e58-ea28b50f253b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: PL 🇵🇱 | @Raydikalx | C53619
@@ -12175,17 +10704,6 @@ proxies:
   type: vless
   udp: true
   uuid: 48802392-206f-44de-85e8-2f5fc88711f7
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | FF1E76
-  network: tcp
-  port: 443
-  server: static.122.127.238.62.clients.your-server.de
-  servername: static.224.138.28.2.clients.your-server.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ac211a-559a-4273-adb7-35281587a7e2
 - client-fingerprint: chrome
   name: PL 🇵🇱 | @Raydikalx | 2D6687
   network: tcp
@@ -13228,20 +11746,6 @@ proxies:
   udp: true
   uuid: 5875bfda-b470-4691-804a-e408372c9147
 - client-fingerprint: chrome
-  name: PL 🇵🇱 | @Raydikalx | 3A9BF4
-  network: tcp
-  port: 41503
-  reality-opts:
-    public-key: RIGmegmuEpwjJWkWnJF_woRYpLH5h8d_3uZQrcqgeRs
-    short-id: acabab18bfcf51f4
-    support-x25519mlkem768: true
-  server: 132.243.212.205
-  servername: github.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 58984fe1-5f01-486b-bb68-c2f8352d7a92
-- client-fingerprint: chrome
   name: SG 🇸🇬 | @Raydikalx | 57EF4A
   network: tcp
   port: 443
@@ -13301,21 +11805,6 @@ proxies:
   type: vless
   udp: true
   uuid: 5ab66aba-6f8a-44d7-add2-f96f2f13b83d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | 53A825
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: MjRaYQ5TjfU2rfHxVQ2Sa4nXRHHvsMvi3DW-x09n8Ts
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 2.56.172.228
-  servername: poland.b2ai.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5b754a1a-11aa-4df9-a8ba-44af9a579fe1
 - name: SG 🇸🇬 | @Raydikalx | CDC490
   network: ws
   port: 2053
@@ -13357,16 +11846,6 @@ proxies:
   type: vless
   udp: true
   uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-- name: PL 🇵🇱 | @Raydikalx | 675BE4
-  network: ws
-  port: 443
-  server: 94.183.209.43
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5e7ecc47-e424-4653-876e-c7515a2c82b4
-  ws-opts:
-    path: /
 - name: TR 🇹🇷 | @Raydikalx | 996B92
   network: ws
   port: 2052
@@ -13380,160 +11859,6 @@ proxies:
     headers:
       Host: bastona.aroonsid.ir
     path: /?ed=1024
-- name: TR 🇹🇷 | @Raydikalx | 89F5EA
-  network: ws
-  port: 2052
-  server: coniiro.appleseraj.ir
-  servername: buligh.aroonsid.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: buligh.aroonsid.ir
-    path: /?ed=1024
-- name: TR 🇹🇷 | @Raydikalx | C4E048
-  network: ws
-  port: 2052
-  server: coniiro.appleseraj.ir
-  servername: latvia.aroonsid.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: latvia.aroonsid.ir
-    path: /?ed=1024
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | 0B5022
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: bbbbbposawe-iuu.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: bbbbbposawe-iuu.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | DB7B2E
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: belgho.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: belgho.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | 325815
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: ctur.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: ctur.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | 23DBEE
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: eunetherla.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: eunetherla.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | 03BB59
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: nurenbbbb.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: nurenbbbb.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | 40E0FF
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: nuverv.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: nuverv.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | D6D3B1
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: polobash.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: polobash.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | 33EBBC
-  network: ws
-  port: 2083
-  server: solar.appleseraj.ir
-  servername: rouwwwfrance.appleseraj.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ed7fb94-bacd-485b-aca1-6a439738ed1f
-  ws-opts:
-    headers:
-      Host: rouwwwfrance.appleseraj.ir
-    path: /?ed=2048
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: grpc
-  name: PL 🇵🇱 | @Raydikalx | AE0005
-  network: grpc
-  port: 8090
-  reality-opts:
-    public-key: J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs
-    short-id: 6b2f4e6ac9b1d2f0
-    support-x25519mlkem768: true
-  server: 144.31.1.201
-  servername: mold.speedload.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5f829d2f-2f13-450c-81ac-e9832b8e47ec
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK 🇭🇰 | @Raydikalx | 5531A3
@@ -13549,38 +11874,6 @@ proxies:
   type: vless
   udp: true
   uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: TR 🇹🇷 | @Raydikalx | 123B45
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
-    short-id: ''
-    support-x25519mlkem768: true
-  server: sawyers-debrief.sports-streams.org
-  servername: www.samsung.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6075a465-3bbf-4b05-9cbc-e5af884bc4ea
-- encryption: mlkem768x25519plus.native.0rtt.N1oxcKhA4M6Jl_2oVZAXib6-LS2QMRutMviT6-9AKmU
-  http-opts:
-    headers:
-      Host:
-      - account.xiaomi.com
-    method: GET
-    path:
-    - /
-  name: IT 🇮🇹 | @Raydikalx | 5A1DD6
-  network: http
-  port: 8080
-  server: tuntey.poefauscw.ir
-  servername: account.xiaomi.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 61393afa-169b-42a9-98c7-7e032183add6
 - name: SG 🇸🇬 | @Raydikalx | D3DD44
   network: ws
   port: 45119
@@ -13594,36 +11887,6 @@ proxies:
     headers:
       Host: 138.2.102.168
     path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | EF5B6B
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 130.78.31.143
-  servername: pl2.wlvpn.store
-  tls: true
-  type: vless
-  udp: true
-  uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | 2C1403
-  network: tcp
-  port: 8080
-  reality-opts:
-    public-key: rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs
-    short-id: 4cc13b9ea2272f0e
-    support-x25519mlkem768: true
-  server: 91.108.249.147
-  servername: igra.njservice.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 62042f4d-edda-48f7-9988-6e4e99c2ee2b
 - client-fingerprint: chrome
   name: ES 🇪🇸 | @Raydikalx | E9BA7B
   network: tcp
@@ -13685,20 +11948,6 @@ proxies:
   type: vless
   udp: true
   uuid: 63752397-93b6-4508-960e-d02af372e220
-- client-fingerprint: chrome
-  name: SE 🇸🇪 | @Raydikalx | A92798
-  network: ws
-  port: 443
-  server: 13.61.204.146
-  servername: aws92-a1f3.ir-learn.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
-  ws-opts:
-    headers:
-      Host: aws92-a1f3.ir-learn.com
-    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
 - client-fingerprint: chrome
   name: TH 🇹🇭 | @Raydikalx | 827305
   network: tcp
@@ -13865,21 +12114,6 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | AF24F5
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 149.22.91.238
-  servername: adfstat.yandex.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: SG 🇸🇬 | @Raydikalx | 38D053
   network: tcp
   port: 52014
@@ -13889,21 +12123,6 @@ proxies:
     support-x25519mlkem768: true
   server: 149.88.106.67
   servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: SG 🇸🇬 | @Raydikalx | DC5407
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 149.88.106.67
-  servername: adfstat.yandex.ru
   tls: true
   type: vless
   udp: true
@@ -13970,7 +12189,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: MX 🇲🇽 | @Raydikalx | F5E294
+  name: MX 🇲🇽 | @Raydikalx | 586E48
   network: tcp
   port: 52014
   reality-opts:
@@ -14000,7 +12219,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: BR 🇧🇷 | @Raydikalx | 8302E4
+  name: BR 🇧🇷 | @Raydikalx | 17A083
   network: tcp
   port: 52014
   reality-opts:
@@ -14030,7 +12249,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: BR 🇧🇷 | @Raydikalx | 295996
+  name: BR 🇧🇷 | @Raydikalx | F2D92A
   network: tcp
   port: 52014
   reality-opts:
@@ -14195,7 +12414,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | DEF8AF
+  name: ES 🇪🇸 | @Raydikalx | 6B0A71
   network: tcp
   port: 52014
   reality-opts:
@@ -14360,7 +12579,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: MD 🇲🇩 | @Raydikalx | D790E1
+  name: MD 🇲🇩 | @Raydikalx | 6953DD
   network: tcp
   port: 52014
   reality-opts:
@@ -14555,36 +12774,6 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: TR 🇹🇷 | @Raydikalx | F08853
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 168.222.66.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: TR 🇹🇷 | @Raydikalx | 206E7A
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 168.222.66.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: VN 🇻🇳 | @Raydikalx | 0A02CF
   network: tcp
   port: 52014
@@ -14705,21 +12894,6 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: UA 🇺🇦 | @Raydikalx | 1F1EF2
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 178.94.237.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: UA 🇺🇦 | @Raydikalx | F47751
   network: tcp
   port: 52014
@@ -14728,141 +12902,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
     support-x25519mlkem768: true
   server: 178.94.237.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | 2332B2
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 178.95.224.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | 2581F2
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 178.95.224.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | F413A5
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.106
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | F44FCC
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | EEE957
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.134
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | 264378
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.143
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | 288218
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.152
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | 04942C
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | E26905
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 185.164.175.34
   servername: cloudflare.com
   tls: true
   type: vless
@@ -15140,7 +13179,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: IL 🇮🇱 | @Raydikalx | 0C2009
+  name: IL 🇮🇱 | @Raydikalx | 5B2CB3
   network: tcp
   port: 52014
   reality-opts:
@@ -15148,36 +13187,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
     support-x25519mlkem768: true
   server: 79.176.255.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | 880678
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 80.174.120.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | B2BAE4
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 80.174.120.7
   servername: cloudflare.com
   tls: true
   type: vless
@@ -15365,7 +13374,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: BE 🇧🇪 | @Raydikalx | 1C501C
+  name: BE 🇧🇪 | @Raydikalx | 470638
   network: tcp
   port: 52014
   reality-opts:
@@ -15515,6 +13524,21 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: BE 🇧🇪 | @Raydikalx | 103941
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+    support-x25519mlkem768: true
+  server: 82.152.192.58
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: BE 🇧🇪 | @Raydikalx | D9062D
   network: tcp
   port: 52014
@@ -15590,7 +13614,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: BG 🇧🇬 | @Raydikalx | 32775C
+  name: BG 🇧🇬 | @Raydikalx | B45EFB
   network: tcp
   port: 52014
   reality-opts:
@@ -15620,7 +13644,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: NO 🇳🇴 | @Raydikalx | 70CB42
+  name: NO 🇳🇴 | @Raydikalx | 11586C
   network: tcp
   port: 52014
   reality-opts:
@@ -15665,7 +13689,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: HR 🇭🇷 | @Raydikalx | A9A4B0
+  name: HR 🇭🇷 | @Raydikalx | 093235
   network: tcp
   port: 52014
   reality-opts:
@@ -15695,7 +13719,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: GR 🇬🇷 | @Raydikalx | 4693D1
+  name: GR 🇬🇷 | @Raydikalx | D450AA
   network: tcp
   port: 52014
   reality-opts:
@@ -15920,7 +13944,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: RS 🇷🇸 | @Raydikalx | 8C39D3
+  name: RS 🇷🇸 | @Raydikalx | 9733A7
   network: tcp
   port: 52014
   reality-opts:
@@ -15988,126 +14012,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
     support-x25519mlkem768: true
   server: 91.146.124.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | 864A2B
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | 4A6633
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | AC97E6
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | EF1C21
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.43
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | F19C26
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.52
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | 01F934
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.61
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | 8402ED
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.70
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | 160A02
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-    support-x25519mlkem768: true
-  server: 93.177.115.79
   servername: cloudflare.com
   tls: true
   type: vless
@@ -16184,21 +14088,6 @@ proxies:
     mode: auto
     path: /
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | BAFFFD
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo
-    short-id: 54e6b22bb76580ce
-    support-x25519mlkem768: true
-  server: 103.17.203.116
-  servername: pl02.stillgrid.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 696a23e6-12b3-43e6-bdfe-e5c0a9d21242
-- client-fingerprint: chrome
   name: IN 🇮🇳 | @Raydikalx | 6D2E71
   network: ws
   port: 443
@@ -16224,82 +14113,6 @@ proxies:
   type: vless
   udp: true
   uuid: 6b6611f8-dab3-4c06-957e-3a40527ae3e3
-- client-fingerprint: chrome
-  name: TR 🇹🇷 | @Raydikalx | 299089
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: 4g8R0-Acc1LjppgvUopldH0Wg3JA2tPXvYB96aJnigo
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 130.49.11.5
-  servername: res.cdn.office.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6eb14340-a12c-fa34-bfac-12544f895c79
-  xhttp-opts:
-    host: res.cdn.office.net
-    mode: auto
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-- client-fingerprint: chrome
-  name: TR 🇹🇷 | @Raydikalx | D9CD3B
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: lDi6FDdd5qUFMjjR1JDidfUU2qE_U1L90VjNTzPyQhs
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 130.49.11.5
-  servername: dl.google.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6eb14340-a12c-fa34-bfac-12544f895c79
-  xhttp-opts:
-    host: dl.google.com
-    mode: auto
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: TunService
-  name: TR 🇹🇷 | @Raydikalx | 94EE1B
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: FOQzn10eHqu4F5xOxiXW2bTDG8lH4TdOXP6A5rDqKFk
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 130.49.11.5
-  servername: download.nvidia.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6eb14340-a12c-fa34-bfac-12544f895c79
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: TunService
-  name: TR 🇹🇷 | @Raydikalx | B5B2CB
-  network: grpc
-  port: 8443
-  reality-opts:
-    public-key: jYD82Xg6TRu2lR0XINMWxKb8dNycDwF-H28ZrtiafUo
-    short-id: ''
-    support-x25519mlkem768: true
-  server: 130.49.11.5
-  servername: cdn.steamstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6eb14340-a12c-fa34-bfac-12544f895c79
-- name: PL 🇵🇱 | @Raydikalx | 68DBEE
-  network: tcp
-  port: 25585
-  server: 64.176.64.194
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6eebb521-1844-4c3c-bf54-fb0e19870f80
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: LV 🇱🇻 | @Raydikalx | 85958C
@@ -16372,23 +14185,6 @@ proxies:
     headers:
       Host: laoye.in-gect.fun
     path: /
-- encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
-  http-opts:
-    headers:
-      Host:
-      - play.googleapis.com
-    method: GET
-    path:
-    - /
-  name: TR 🇹🇷 | @Raydikalx | DC7ACD
-  network: http
-  port: 8443
-  server: tr.subscriptionservice.ir
-  servername: play.googleapis.com
-  tls: false
-  type: vless
-  udp: true
-  uuid: 7249a946-068c-43f8-8ada-29b1868df1d8
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: LT 🇱🇹 | @Raydikalx | A8A271
@@ -16430,19 +14226,6 @@ proxies:
   type: vless
   udp: true
   uuid: 73a27a6d-a111-4576-a6b3-e8594aeac2f2
-- name: TR 🇹🇷 | @Raydikalx | 85DACE
-  network: ws
-  port: 2087
-  server: game.celvixo.ir
-  servername: cp.xelzano.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 756adb20-33b5-44a0-597f-72e66ccebebd
-  ws-opts:
-    headers:
-      Host: cp.xelzano.ir
-    path: /
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: grpc-tunnel
@@ -16995,23 +14778,6 @@ proxies:
     mode: auto
     path: /b8781628721c
 - client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | AA29BD
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
-    support-x25519mlkem768: true
-  server: 82.41.188.200
-  servername: 19636dx.pl15.hollins.pics
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
-  xhttp-opts:
-    host: 19636dx.pl15.hollins.pics
-    path: /b8781628721c
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: AT 🇦🇹 | @Raydikalx | CF3DCB
   network: tcp
@@ -17154,21 +14920,6 @@ proxies:
   type: vless
   udp: true
   uuid: 91ad30e9-ab06-4b4c-9fb9-1c2aa97d8b3a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | A7BFCE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
-    short-id: ad9e6079
-    support-x25519mlkem768: true
-  server: 8.220.198.29
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK 🇭🇰 | @Raydikalx | 2A6D06
@@ -17405,20 +15156,6 @@ proxies:
   udp: true
   uuid: '@narcod_ping'
 - client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | 4813A3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-    support-x25519mlkem768: true
-  server: 71b840t.de40.hopnode.icu
-  servername: 71b840t.de40.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
-- client-fingerprint: chrome
   name: VN 🇻🇳 | @Raydikalx | 11024B
   network: tcp
   port: 56026
@@ -17475,21 +15212,6 @@ proxies:
   type: vless
   udp: true
   uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | D688D6
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-    support-x25519mlkem768: true
-  server: 203.227.191.97
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
 - client-fingerprint: chrome
   name: BG 🇧🇬 | @Raydikalx | 927B16
   network: tcp
@@ -18256,38 +15978,6 @@ proxies:
   udp: true
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | 908CCF
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
-    short-id: 9acff4d98e2fbcc6
-    support-x25519mlkem768: true
-  server: 82.41.188.206
-  servername: 35295cx.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  xhttp-opts:
-    host: 35295cx.us8.h1clayd.click
-    mode: auto
-    path: /1812842934d4
-- client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | 44866D
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: UoS8qZ74hP_ECcncCz55lzvlcVss3R7VA0WYZE0YQCY
-    short-id: ba2a3dce62b99092
-    support-x25519mlkem768: true
-  server: 82.41.188.206
-  servername: 04535dt.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- client-fingerprint: chrome
   name: IL 🇮🇱 | @Raydikalx | FEE366
   network: xhttp
   port: 443
@@ -18425,23 +16115,6 @@ proxies:
   type: vless
   udp: true
   uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-- client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | F2EA17
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-    support-x25519mlkem768: true
-  server: 82.41.188.145
-  servername: 5852aax.pl7.fernpath.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  xhttp-opts:
-    host: 5852aax.pl7.fernpath.top
-    path: /
 - client-fingerprint: chrome
   name: HK 🇭🇰 | @Raydikalx | D4FC94
   network: tcp
@@ -18969,20 +16642,6 @@ proxies:
   udp: true
   uuid: f62a37f3-f7df-4673-a7c8-06a9fc72c6ea
 - client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | 0DE87F
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: rR6vq26ycks7H-l3BsILkoGGrstERiq29OBK3f0iJh8
-    short-id: e950fff12c72c79d
-    support-x25519mlkem768: true
-  server: 57be90t.de27.quorral.top
-  servername: 57be90t.de27.quorral.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: f6a929d7-cba1-4c81-aad5-bfbb0b07e300
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: HK 🇭🇰 | @Raydikalx | 1893EC
   network: tcp
@@ -18992,21 +16651,6 @@ proxies:
     short-id: c6ef72e4635d15a5
     support-x25519mlkem768: true
   server: 45.196.201.30
-  servername: storage.yandex.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: f75814f6-8f81-4847-b792-168c41f2dc85
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: HK 🇭🇰 | @Raydikalx | 144987
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: zii4nGNapnFKL6SN8GzWNqFlElBvUCUFUThEP0kFH04
-    short-id: c6ef72e4635d15a5
-    support-x25519mlkem768: true
-  server: 45.196.201.64
   servername: storage.yandex.net
   tls: true
   type: vless
@@ -19129,21 +16773,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 41F631
-  network: ws
-  port: 56780
-  server: 103.225.22.54
-  servername: www.bing.com
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-- alterId: 0
-  cipher: auto
   name: BR 🇧🇷 | @Raydikalx | 0248DF
   network: tcp
   port: 1270
@@ -19173,43 +16802,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 9b76bc31-17a5-4454-934a-8d5fb602cd70
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 7E8798
-  network: tcp
-  port: 800
-  server: 129.154.61.196
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | C1BBF7
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | A99D73
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: kr02.a0a.xyz
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
   name: KZ 🇰🇿 | @Raydikalx | 1C1993
@@ -19339,18 +16931,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | DCBEC5
-  network: ws
-  port: 39892
-  server: 140.238.2.81
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  ws-opts:
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
 - alterId: 0
   cipher: auto
   name: NP 🇳🇵 | @Raydikalx | B54BA6
@@ -19840,123 +17420,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: BR 🇧🇷 | @Raydikalx | 961205
-  network: tcp
-  port: 1270
-  server: 151.244.213.62
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: BR 🇧🇷 | @Raydikalx | A54D0E
-  network: tcp
-  port: 1270
-  server: 151.244.213.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: BR 🇧🇷 | @Raydikalx | BC16E9
-  network: tcp
-  port: 11371
-  server: 151.244.213.6
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 065FA6
-  network: tcp
-  port: 11371
-  server: 151.247.44.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | C1CAF5
-  network: tcp
-  port: 11371
-  server: 151.247.44.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 9CF2DB
-  network: tcp
-  port: 1270
-  server: 151.247.44.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | EF49D0
-  network: tcp
-  port: 1270
-  server: 151.247.44.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | F73285
-  network: tcp
-  port: 11371
-  server: 151.247.44.6
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 8AE0BC
-  network: tcp
-  port: 11371
-  server: 151.247.44.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 8688D1
-  network: tcp
-  port: 11371
-  server: 151.247.44.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | F5E9FC
-  network: tcp
-  port: 1270
-  server: 151.247.44.8
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: MY 🇲🇾 | @Raydikalx | F47353
   network: tcp
   port: 1270
@@ -20077,7 +17540,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: IN 🇮🇳 | @Raydikalx | CE7AA1
+  name: IN 🇮🇳 | @Raydikalx | 1CEAE5
   network: tcp
   port: 11371
   server: 155.117.141.6
@@ -20109,7 +17572,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: AU 🇦🇺 | @Raydikalx | 05154B
+  name: AU 🇦🇺 | @Raydikalx | 00D2E0
   network: tcp
   port: 1270
   server: 158.173.18.208
@@ -21151,27 +18614,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: BE 🇧🇪 | @Raydikalx | 0A59AF
-  network: tcp
-  port: 1270
-  server: 82.152.192.161
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: BE 🇧🇪 | @Raydikalx | FD3050
-  network: tcp
-  port: 11371
-  server: 82.152.192.167
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: BG 🇧🇬 | @Raydikalx | 200CEA
   network: tcp
   port: 11371
@@ -22012,76 +19454,77 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
-- name: 🚀 VPN
+- default: ⚡ Автовыбор
+  name: 🚀 VPN
   proxies:
   - ⚡ Автовыбор
-  - 🇺🇸 Америка
-  - 🇩🇪 Германия
-  - 🇬🇧 Британия
-  - 🇳🇱 Нидерланды
-  - 🇫🇷 Франция
-  - 🇨🇦 Канада
-  - 🇮🇷 Иран
-  - 🇷🇺 Россия
-  - 🌐 Глобальные
-  - 🇸🇬 Сингапур
-  - 🇸🇪 Швеция
-  - 🇯🇵 Япония
-  - 🇫🇮 Финляндия
-  - 🇮🇹 Италия
-  - 🇨🇭 Швейцария
-  - 🇵🇱 Польша
-  - 🇪🇸 Испания
-  - 🇹🇷 Турция
-  - 🇧🇪 Бельгия
-  - 🇮🇪 Ирландия
-  - 🇭🇰 Гонконг
-  - 🇰🇷 Корея
-  - 🇧🇷 Бразилия
-  - 🇪🇪 Эстония
-  - 🇦🇹 Австрия
-  - 🇮🇱 Израиль
-  - 🇲🇽 Мексика
-  - 🇱🇻 Латвия
-  - 🇷🇸 Сербия
-  - 🇧🇬 Болгария
-  - 🇰🇿 Казахстан
-  - 🇮🇳 Индия
-  - 🇹🇼 Тайвань
-  - 🇷🇴 Румыния
-  - 🇳🇴 Норвегия
-  - 🇱🇹 Литва
-  - 🇹🇭 Таиланд
-  - 🇦🇺 Австралия
-  - 🇨🇿 Чехия
-  - 🇿🇦 ЮАР
-  - 🇮🇩 Индонезия
-  - 🇲🇩 Молдова
-  - 🇺🇦 Украина
-  - 🇸🇰 Словакия
-  - 🇳🇿 Новая Зеландия
-  - 🇱🇺 Люксембург
-  - 🇦🇪 ОАЭ
-  - 🇻🇳 Вьетнам
-  - 🇱🇰 Шри-Ланка
-  - 🇲🇾 Малайзия
-  - 🇮🇸 Исландия
-  - 🇵🇹 Португалия
-  - 🇳🇬 Нигерия
-  - 🇨🇴 Колумбия
-  - 🇹🇲 Туркменистан
-  - 🇵🇭 Филиппины
-  - 🇭🇷 Хорватия
-  - 🇪🇬 Египет
-  - 🇹🇯 Таджикистан
-  - 🇬🇷 Греция
-  - 🇭🇺 Венгрия
-  - 🇩🇰 Дания
-  - 🇳🇵 Непал
-  - 🇰🇭 Камбоджа
-  - 🇦🇱 Албания
-  - 🇦🇷 Аргентина
-  - 🇧🇾 Беларусь
+  - 🇺🇸 Америка авто
+  - 🇩🇪 Германия авто
+  - 🇬🇧 Британия авто
+  - 🇳🇱 Нидерланды авто
+  - 🇫🇷 Франция авто
+  - 🇨🇦 Канада авто
+  - 🇮🇷 Иран авто
+  - 🇷🇺 Россия авто
+  - 🌐 Глобальные авто
+  - 🇸🇬 Сингапур авто
+  - 🇸🇪 Швеция авто
+  - 🇯🇵 Япония авто
+  - 🇫🇮 Финляндия авто
+  - 🇮🇹 Италия авто
+  - 🇵🇱 Польша авто
+  - 🇨🇭 Швейцария авто
+  - 🇪🇸 Испания авто
+  - 🇹🇷 Турция авто
+  - 🇮🇪 Ирландия авто
+  - 🇭🇰 Гонконг авто
+  - 🇧🇪 Бельгия авто
+  - 🇰🇷 Корея авто
+  - 🇧🇷 Бразилия авто
+  - 🇪🇪 Эстония авто
+  - 🇦🇹 Австрия авто
+  - 🇮🇱 Израиль авто
+  - 🇲🇽 Мексика авто
+  - 🇱🇻 Латвия авто
+  - 🇷🇸 Сербия авто
+  - 🇰🇿 Казахстан авто
+  - 🇧🇬 Болгария авто
+  - 🇹🇼 Тайвань авто
+  - 🇮🇳 Индия авто
+  - 🇷🇴 Румыния авто
+  - 🇹🇭 Таиланд авто
+  - 🇦🇺 Австралия авто
+  - 🇱🇹 Литва авто
+  - 🇳🇴 Норвегия авто
+  - 🇮🇩 Индонезия авто
+  - 🇨🇿 Чехия авто
+  - 🇲🇩 Молдова авто
+  - 🇿🇦 ЮАР авто
+  - 🇸🇰 Словакия авто
+  - 🇳🇿 Новая Зеландия авто
+  - 🇦🇪 ОАЭ авто
+  - 🇻🇳 Вьетнам авто
+  - 🇱🇺 Люксембург авто
+  - 🇺🇦 Украина авто
+  - 🇱🇰 Шри-Ланка авто
+  - 🇲🇾 Малайзия авто
+  - 🇵🇹 Португалия авто
+  - 🇳🇬 Нигерия авто
+  - 🇭🇷 Хорватия авто
+  - 🇮🇸 Исландия авто
+  - 🇹🇲 Туркменистан авто
+  - 🇵🇭 Филиппины авто
+  - 🇪🇬 Египет авто
+  - 🇨🇴 Колумбия авто
+  - 🇬🇷 Греция авто
+  - 🇭🇺 Венгрия авто
+  - 🇩🇰 Дания авто
+  - 🇳🇵 Непал авто
+  - 🇰🇭 Камбоджа авто
+  - 🇹🇯 Таджикистан авто
+  - 🇦🇱 Албания авто
+  - 🇦🇷 Аргентина авто
+  - 🇧🇾 Беларусь авто
   type: select
 - interval: 180
   name: ⚡ Автовыбор
@@ -22100,56 +19543,56 @@ proxy-groups:
   - JP 🇯🇵 | @Raydikalx | CADA5C
   - FI 🇫🇮 | @Raydikalx | D34A3F
   - IT 🇮🇹 | @Raydikalx | D8F208
-  - CH 🇨🇭 | @Raydikalx | 710F46
   - PL 🇵🇱 | @Raydikalx | 668B1D
+  - CH 🇨🇭 | @Raydikalx | 710F46
   - ES 🇪🇸 | @Raydikalx | 0C90AA
   - TR 🇹🇷 | @Raydikalx | 10C884
-  - BE 🇧🇪 | @Raydikalx | 2F3D33
   - IE 🇮🇪 | @Raydikalx | 14B933
   - HK 🇭🇰 | @Raydikalx | E6A2D1
+  - BE 🇧🇪 | @Raydikalx | 2F3D33
   - KR 🇰🇷 | @Raydikalx | A88C94
-  - BR 🇧🇷 | @Raydikalx | DCC010
+  - BR 🇧🇷 | @Raydikalx | C34A6E
   - EE 🇪🇪 | @Raydikalx | 5971C2
   - AT 🇦🇹 | @Raydikalx | EFE3AA
-  - IL 🇮🇱 | @Raydikalx | E4E584
+  - IL 🇮🇱 | @Raydikalx | 27335F
   - MX 🇲🇽 | @Raydikalx | BA6A20
   - LV 🇱🇻 | @Raydikalx | 47A9ED
   - RS 🇷🇸 | @Raydikalx | 65176D
-  - BG 🇧🇬 | @Raydikalx | E49E09
   - KZ 🇰🇿 | @Raydikalx | 863626
-  - IN 🇮🇳 | @Raydikalx | 3D62B9
+  - BG 🇧🇬 | @Raydikalx | BB4C98
   - TW 🇹🇼 | @Raydikalx | 9AB371
+  - IN 🇮🇳 | @Raydikalx | 0A66AE
   - RO 🇷🇴 | @Raydikalx | 1B770D
-  - NO 🇳🇴 | @Raydikalx | 3C0E8A
-  - LT 🇱🇹 | @Raydikalx | F61107
   - TH 🇹🇭 | @Raydikalx | C53704
   - AU 🇦🇺 | @Raydikalx | E58BD6
-  - CZ 🇨🇿 | @Raydikalx | 8F4945
-  - ZA 🇿🇦 | @Raydikalx | 7A77FD
+  - LT 🇱🇹 | @Raydikalx | CB9299
+  - NO 🇳🇴 | @Raydikalx | 8E8F2E
   - ID 🇮🇩 | @Raydikalx | 661DD0
+  - CZ 🇨🇿 | @Raydikalx | 8F4945
   - MD 🇲🇩 | @Raydikalx | 34979C
-  - UA 🇺🇦 | @Raydikalx | 60F3CD
+  - ZA 🇿🇦 | @Raydikalx | C87310
   - SK 🇸🇰 | @Raydikalx | F441C5
-  - NZ 🇳🇿 | @Raydikalx | 112D94
-  - LU 🇱🇺 | @Raydikalx | 99AE26
+  - NZ 🇳🇿 | @Raydikalx | 8319D8
   - AE 🇦🇪 | @Raydikalx | 978D6C
   - VN 🇻🇳 | @Raydikalx | 97605A
+  - LU 🇱🇺 | @Raydikalx | 114C3C
+  - UA 🇺🇦 | @Raydikalx | 02804A
   - LK 🇱🇰 | @Raydikalx | D15622
   - MY 🇲🇾 | @Raydikalx | 7E8EC6
-  - IS 🇮🇸 | @Raydikalx | 95BA77
   - PT 🇵🇹 | @Raydikalx | 29A1F3
   - NG 🇳🇬 | @Raydikalx | 6407C4
-  - CO 🇨🇴 | @Raydikalx | 4818AB
+  - HR 🇭🇷 | @Raydikalx | D67D82
+  - IS 🇮🇸 | @Raydikalx | B5BB46
   - TM 🇹🇲 | @Raydikalx | 045443
   - PH 🇵🇭 | @Raydikalx | 9C0F09
-  - HR 🇭🇷 | @Raydikalx | D67D82
   - EG 🇪🇬 | @Raydikalx | 4FCFA2
-  - TJ 🇹🇯 | @Raydikalx | 917366
+  - CO 🇨🇴 | @Raydikalx | 4818AB
   - GR 🇬🇷 | @Raydikalx | F0309F
   - HU 🇭🇺 | @Raydikalx | 5C1081
   - DK 🇩🇰 | @Raydikalx | BC59F0
   - NP 🇳🇵 | @Raydikalx | 93DEC4
   - KH 🇰🇭 | @Raydikalx | 25CC4C
+  - TJ 🇹🇯 | @Raydikalx | 1CB107
   - AL 🇦🇱 | @Raydikalx | 857FC7
   - AR 🇦🇷 | @Raydikalx | 11F19C
   - BY 🇧🇾 | @Raydikalx | 762E04
@@ -22162,61 +19605,61 @@ proxy-groups:
   - IR 🇮🇷 | @Raydikalx | 06A30A
   - RU 🇷🇺 | @Raydikalx | F89366
   - Global 🌐 | @Raydikalx | E7FA9C
-  - SG 🇸🇬 | @Raydikalx | E1ED10
+  - SG 🇸🇬 | @Raydikalx | EA55E0
   - SE 🇸🇪 | @Raydikalx | A885D4
   - JP 🇯🇵 | @Raydikalx | 4BB22B
   - FI 🇫🇮 | @Raydikalx | A5D1E1
   - IT 🇮🇹 | @Raydikalx | C5ECEE
-  - CH 🇨🇭 | @Raydikalx | 1F353B
   - PL 🇵🇱 | @Raydikalx | 9BED5E
+  - CH 🇨🇭 | @Raydikalx | 1F353B
   - ES 🇪🇸 | @Raydikalx | 1F2750
   - TR 🇹🇷 | @Raydikalx | EA3F0C
-  - BE 🇧🇪 | @Raydikalx | 2C12CF
   - IE 🇮🇪 | @Raydikalx | F895B4
   - HK 🇭🇰 | @Raydikalx | 9C5DA8
+  - BE 🇧🇪 | @Raydikalx | 2C12CF
   - KR 🇰🇷 | @Raydikalx | 164261
-  - BR 🇧🇷 | @Raydikalx | EA148D
+  - BR 🇧🇷 | @Raydikalx | A1385C
   - EE 🇪🇪 | @Raydikalx | 3743DD
   - AT 🇦🇹 | @Raydikalx | 316300
-  - IL 🇮🇱 | @Raydikalx | 27335F
+  - IL 🇮🇱 | @Raydikalx | 89BD52
   - MX 🇲🇽 | @Raydikalx | 9AD472
   - LV 🇱🇻 | @Raydikalx | 04B41A
   - RS 🇷🇸 | @Raydikalx | CFB4C9
-  - BG 🇧🇬 | @Raydikalx | BB4C98
   - KZ 🇰🇿 | @Raydikalx | 3C299B
-  - IN 🇮🇳 | @Raydikalx | 0A66AE
+  - BG 🇧🇬 | @Raydikalx | C7D588
   - TW 🇹🇼 | @Raydikalx | 16244C
+  - IN 🇮🇳 | @Raydikalx | 301BB8
   - RO 🇷🇴 | @Raydikalx | 73C6C6
-  - NO 🇳🇴 | @Raydikalx | 8E8F2E
-  - LT 🇱🇹 | @Raydikalx | CB9299
   - TH 🇹🇭 | @Raydikalx | 2373E1
   - AU 🇦🇺 | @Raydikalx | 0B47D7
-  - CZ 🇨🇿 | @Raydikalx | 4F829D
-  - ZA 🇿🇦 | @Raydikalx | C87310
+  - LT 🇱🇹 | @Raydikalx | CFAEDC
+  - NO 🇳🇴 | @Raydikalx | 05B394
   - ID 🇮🇩 | @Raydikalx | 49126A
+  - CZ 🇨🇿 | @Raydikalx | 4F829D
   - MD 🇲🇩 | @Raydikalx | 1DD9D7
-  - UA 🇺🇦 | @Raydikalx | 19AF12
+  - ZA 🇿🇦 | @Raydikalx | EE34E4
   - SK 🇸🇰 | @Raydikalx | DCFABD
-  - NZ 🇳🇿 | @Raydikalx | 8319D8
-  - LU 🇱🇺 | @Raydikalx | 114C3C
+  - NZ 🇳🇿 | @Raydikalx | 9B4786
   - AE 🇦🇪 | @Raydikalx | A97C19
   - VN 🇻🇳 | @Raydikalx | 976C26
+  - LU 🇱🇺 | @Raydikalx | B4EC94
+  - UA 🇺🇦 | @Raydikalx | 1FCA8C
   - LK 🇱🇰 | @Raydikalx | EB3825
   - MY 🇲🇾 | @Raydikalx | 07446A
-  - IS 🇮🇸 | @Raydikalx | B5BB46
   - PT 🇵🇹 | @Raydikalx | EB316B
   - NG 🇳🇬 | @Raydikalx | 955D4E
-  - CO 🇨🇴 | @Raydikalx | 78A2C7
+  - HR 🇭🇷 | @Raydikalx | FEE7AD
+  - IS 🇮🇸 | @Raydikalx | 68B964
   - TM 🇹🇲 | @Raydikalx | 8BA33C
   - PH 🇵🇭 | @Raydikalx | 8A7659
-  - HR 🇭🇷 | @Raydikalx | FEE7AD
   - EG 🇪🇬 | @Raydikalx | 3FC0A1
-  - TJ 🇹🇯 | @Raydikalx | 1CB107
+  - CO 🇨🇴 | @Raydikalx | 78A2C7
   - GR 🇬🇷 | @Raydikalx | 5DEA48
   - HU 🇭🇺 | @Raydikalx | 0F3AD2
   - DK 🇩🇰 | @Raydikalx | 47A3C1
   - NP 🇳🇵 | @Raydikalx | E2E1F8
   - KH 🇰🇭 | @Raydikalx | B0163D
+  - TJ 🇹🇯 | @Raydikalx | 90D280
   - AL 🇦🇱 | @Raydikalx | 0F70D9
   - AR 🇦🇷 | @Raydikalx | 52B663
   - BY 🇧🇾 | @Raydikalx | 7C5741
@@ -22229,18 +19672,68 @@ proxy-groups:
   - IR 🇮🇷 | @Raydikalx | 4C5102
   - RU 🇷🇺 | @Raydikalx | DC17B4
   - Global 🌐 | @Raydikalx | 1832CB
-  - SG 🇸🇬 | @Raydikalx | EA55E0
+  - SG 🇸🇬 | @Raydikalx | 2862D0
   - SE 🇸🇪 | @Raydikalx | 5CB364
-  - JP 🇯🇵 | @Raydikalx | FF4D1B
+  - JP 🇯🇵 | @Raydikalx | BD023F
   - FI 🇫🇮 | @Raydikalx | 99E962
   - IT 🇮🇹 | @Raydikalx | 5EBF7B
-  - CH 🇨🇭 | @Raydikalx | 8F1320
   - PL 🇵🇱 | @Raydikalx | A6D963
+  - CH 🇨🇭 | @Raydikalx | 8F1320
+  - ES 🇪🇸 | @Raydikalx | 98580D
+  - TR 🇹🇷 | @Raydikalx | 7311D6
+  - IE 🇮🇪 | @Raydikalx | 6DE75A
+  - HK 🇭🇰 | @Raydikalx | 016020
+  - BE 🇧🇪 | @Raydikalx | C495AB
+  - KR 🇰🇷 | @Raydikalx | 252DA8
+  - BR 🇧🇷 | @Raydikalx | B47170
+  - EE 🇪🇪 | @Raydikalx | 9A9E76
+  - AT 🇦🇹 | @Raydikalx | 92CC9D
+  - IL 🇮🇱 | @Raydikalx | B4AFFF
+  - MX 🇲🇽 | @Raydikalx | 56A80E
+  - LV 🇱🇻 | @Raydikalx | 34DD4E
+  - RS 🇷🇸 | @Raydikalx | 2AEDA3
+  - KZ 🇰🇿 | @Raydikalx | 796AF0
+  - BG 🇧🇬 | @Raydikalx | 042890
+  - TW 🇹🇼 | @Raydikalx | 625F08
+  - IN 🇮🇳 | @Raydikalx | 52BCB7
+  - RO 🇷🇴 | @Raydikalx | 63E6FA
+  - TH 🇹🇭 | @Raydikalx | 84D0BF
+  - AU 🇦🇺 | @Raydikalx | DFABBD
+  - LT 🇱🇹 | @Raydikalx | 5B350F
+  - NO 🇳🇴 | @Raydikalx | 816671
+  - ID 🇮🇩 | @Raydikalx | FE15AB
+  - CZ 🇨🇿 | @Raydikalx | FC439E
+  - MD 🇲🇩 | @Raydikalx | 3A10BD
+  - ZA 🇿🇦 | @Raydikalx | F1E030
+  - SK 🇸🇰 | @Raydikalx | 186D82
+  - NZ 🇳🇿 | @Raydikalx | 76C48F
+  - AE 🇦🇪 | @Raydikalx | 134D04
+  - VN 🇻🇳 | @Raydikalx | 0A02CF
+  - LU 🇱🇺 | @Raydikalx | 401FB0
+  - UA 🇺🇦 | @Raydikalx | ED5606
+  - LK 🇱🇰 | @Raydikalx | B42EBC
+  - MY 🇲🇾 | @Raydikalx | 2DE7C4
+  - PT 🇵🇹 | @Raydikalx | 34970E
+  - NG 🇳🇬 | @Raydikalx | 295085
+  - HR 🇭🇷 | @Raydikalx | 863D1E
+  - IS 🇮🇸 | @Raydikalx | CB9383
+  - TM 🇹🇲 | @Raydikalx | BD1170
+  - PH 🇵🇭 | @Raydikalx | 792C22
+  - EG 🇪🇬 | @Raydikalx | 3D7CFF
+  - CO 🇨🇴 | @Raydikalx | A6964E
+  - GR 🇬🇷 | @Raydikalx | D450AA
+  - HU 🇭🇺 | @Raydikalx | DD7EF1
+  - DK 🇩🇰 | @Raydikalx | EE7B11
+  - NP 🇳🇵 | @Raydikalx | 6B9E96
+  - KH 🇰🇭 | @Raydikalx | 8C5C84
+  - TJ 🇹🇯 | @Raydikalx | DE90F9
+  - AL 🇦🇱 | @Raydikalx | EF9071
+  - AR 🇦🇷 | @Raydikalx | A79DFD
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇺🇸 Америка
+  name: 🇺🇸 Америка авто
   proxies:
   - US 🇺🇸 | @Raydikalx | 97C52D
   - US 🇺🇸 | @Raydikalx | 664AC2
@@ -22292,21 +19785,11 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | F336C7
   - US 🇺🇸 | @Raydikalx | B687A3
   - US 🇺🇸 | @Raydikalx | 88FEAE
-  - US 🇺🇸 | @Raydikalx | 466D05
-  - US 🇺🇸 | @Raydikalx | F56379
-  - US 🇺🇸 | @Raydikalx | 5F23A3
-  - US 🇺🇸 | @Raydikalx | 60D8C1
-  - US 🇺🇸 | @Raydikalx | 3A4F69
-  - US 🇺🇸 | @Raydikalx | 0C7DA8
-  - US 🇺🇸 | @Raydikalx | 2200EE
-  - US 🇺🇸 | @Raydikalx | 7D0462
-  - US 🇺🇸 | @Raydikalx | F909EF
-  - US 🇺🇸 | @Raydikalx | D9FCED
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇩🇪 Германия
+  name: 🇩🇪 Германия авто
   proxies:
   - DE 🇩🇪 | @Raydikalx | FBA013
   - DE 🇩🇪 | @Raydikalx | 49387F
@@ -22358,21 +19841,11 @@ proxy-groups:
   - DE 🇩🇪 | @Raydikalx | ECC62D
   - DE 🇩🇪 | @Raydikalx | 0838A1
   - DE 🇩🇪 | @Raydikalx | 699846
-  - DE 🇩🇪 | @Raydikalx | 75BF25
-  - DE 🇩🇪 | @Raydikalx | 0648FD
-  - DE 🇩🇪 | @Raydikalx | 4022C7
-  - DE 🇩🇪 | @Raydikalx | BBBC21
-  - DE 🇩🇪 | @Raydikalx | 35C1DC
-  - DE 🇩🇪 | @Raydikalx | 8A5C09
-  - DE 🇩🇪 | @Raydikalx | 3AD18F
-  - DE 🇩🇪 | @Raydikalx | 63BDB4
-  - DE 🇩🇪 | @Raydikalx | 47C493
-  - DE 🇩🇪 | @Raydikalx | 922306
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇬🇧 Британия
+  name: 🇬🇧 Британия авто
   proxies:
   - GB 🇬🇧 | @Raydikalx | 3E1DA0
   - GB 🇬🇧 | @Raydikalx | 6510F3
@@ -22424,21 +19897,11 @@ proxy-groups:
   - GB 🇬🇧 | @Raydikalx | 0DC63B
   - GB 🇬🇧 | @Raydikalx | BC3135
   - GB 🇬🇧 | @Raydikalx | 762552
-  - GB 🇬🇧 | @Raydikalx | ADE81A
-  - GB 🇬🇧 | @Raydikalx | 2EA18C
-  - GB 🇬🇧 | @Raydikalx | D1D0FF
-  - GB 🇬🇧 | @Raydikalx | 6D5E54
-  - GB 🇬🇧 | @Raydikalx | C3FB44
-  - GB 🇬🇧 | @Raydikalx | F01E99
-  - GB 🇬🇧 | @Raydikalx | A2A9ED
-  - GB 🇬🇧 | @Raydikalx | 93A28A
-  - GB 🇬🇧 | @Raydikalx | F5B325
-  - GB 🇬🇧 | @Raydikalx | 9DC647
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇳🇱 Нидерланды
+  name: 🇳🇱 Нидерланды авто
   proxies:
   - NL 🇳🇱 | @Raydikalx | 1845FE
   - NL 🇳🇱 | @Raydikalx | 3570AE
@@ -22448,13 +19911,13 @@ proxy-groups:
   - NL 🇳🇱 | @Raydikalx | 874A31
   - NL 🇳🇱 | @Raydikalx | 951920
   - NL 🇳🇱 | @Raydikalx | EAA958
-  - NL 🇳🇱 | @Raydikalx | 2A0A72
   - NL 🇳🇱 | @Raydikalx | E8031B
   - NL 🇳🇱 | @Raydikalx | 3ACE09
   - NL 🇳🇱 | @Raydikalx | E7014E
   - NL 🇳🇱 | @Raydikalx | C3776B
   - NL 🇳🇱 | @Raydikalx | B3FCE7
   - NL 🇳🇱 | @Raydikalx | 84F9C4
+  - NL 🇳🇱 | @Raydikalx | 8234CD
   - NL 🇳🇱 | @Raydikalx | BED081
   - NL 🇳🇱 | @Raydikalx | AF7F39
   - NL 🇳🇱 | @Raydikalx | F3AEB3
@@ -22479,32 +19942,22 @@ proxy-groups:
   - NL 🇳🇱 | @Raydikalx | 2E8FE6
   - NL 🇳🇱 | @Raydikalx | 94F752
   - NL 🇳🇱 | @Raydikalx | B2C508
+  - NL 🇳🇱 | @Raydikalx | AFF461
   - NL 🇳🇱 | @Raydikalx | C9693C
   - NL 🇳🇱 | @Raydikalx | EBFD38
-  - NL 🇳🇱 | @Raydikalx | A3E60B
   - NL 🇳🇱 | @Raydikalx | 1D5655
   - NL 🇳🇱 | @Raydikalx | 63248D
+  - NL 🇳🇱 | @Raydikalx | 0B2553
   - NL 🇳🇱 | @Raydikalx | 9FFB27
   - NL 🇳🇱 | @Raydikalx | ABEC7F
   - NL 🇳🇱 | @Raydikalx | 5121C9
   - NL 🇳🇱 | @Raydikalx | 88AAFC
   - NL 🇳🇱 | @Raydikalx | DE8D19
-  - NL 🇳🇱 | @Raydikalx | 7522A2
-  - NL 🇳🇱 | @Raydikalx | EB8C6A
-  - NL 🇳🇱 | @Raydikalx | 0D3E02
-  - NL 🇳🇱 | @Raydikalx | 2DF90E
-  - NL 🇳🇱 | @Raydikalx | 7A637F
-  - NL 🇳🇱 | @Raydikalx | 939FEA
-  - NL 🇳🇱 | @Raydikalx | D57BF5
-  - NL 🇳🇱 | @Raydikalx | 94D3F4
-  - NL 🇳🇱 | @Raydikalx | 153D0A
-  - NL 🇳🇱 | @Raydikalx | 779BD2
-  - NL 🇳🇱 | @Raydikalx | 7A310E
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇫🇷 Франция
+  name: 🇫🇷 Франция авто
   proxies:
   - FR 🇫🇷 | @Raydikalx | A8689B
   - FR 🇫🇷 | @Raydikalx | AA0B34
@@ -22548,29 +20001,19 @@ proxy-groups:
   - FR 🇫🇷 | @Raydikalx | 4DEB7E
   - FR 🇫🇷 | @Raydikalx | EFB204
   - FR 🇫🇷 | @Raydikalx | 3BA11E
-  - FR 🇫🇷 | @Raydikalx | EEF269
   - FR 🇫🇷 | @Raydikalx | 1B4105
   - FR 🇫🇷 | @Raydikalx | 8E4990
   - FR 🇫🇷 | @Raydikalx | 2F0A57
-  - FR 🇫🇷 | @Raydikalx | 5BA8F6
   - FR 🇫🇷 | @Raydikalx | 632DFF
-  - FR 🇫🇷 | @Raydikalx | DE84BC
   - FR 🇫🇷 | @Raydikalx | 800084
   - FR 🇫🇷 | @Raydikalx | 7DE708
   - FR 🇫🇷 | @Raydikalx | E55047
   - FR 🇫🇷 | @Raydikalx | 7A5C4A
-  - FR 🇫🇷 | @Raydikalx | C91304
-  - FR 🇫🇷 | @Raydikalx | 6DD939
-  - FR 🇫🇷 | @Raydikalx | 99FE95
-  - FR 🇫🇷 | @Raydikalx | 6F48D4
-  - FR 🇫🇷 | @Raydikalx | D16127
-  - FR 🇫🇷 | @Raydikalx | D5D168
-  - FR 🇫🇷 | @Raydikalx | A15C39
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇨🇦 Канада
+  name: 🇨🇦 Канада авто
   proxies:
   - CA 🇨🇦 | @Raydikalx | 6B12FE
   - CA 🇨🇦 | @Raydikalx | B9E159
@@ -22611,32 +20054,22 @@ proxy-groups:
   - CA 🇨🇦 | @Raydikalx | 759507
   - CA 🇨🇦 | @Raydikalx | 92587A
   - CA 🇨🇦 | @Raydikalx | E6CF11
-  - CA 🇨🇦 | @Raydikalx | EFE3BC
   - CA 🇨🇦 | @Raydikalx | 3E673F
   - CA 🇨🇦 | @Raydikalx | C6F198
   - CA 🇨🇦 | @Raydikalx | D6B971
   - CA 🇨🇦 | @Raydikalx | 612E73
   - CA 🇨🇦 | @Raydikalx | 4F7DBE
-  - CA 🇨🇦 | @Raydikalx | 5A302E
   - CA 🇨🇦 | @Raydikalx | 87756A
   - CA 🇨🇦 | @Raydikalx | D852F6
   - CA 🇨🇦 | @Raydikalx | BB71AD
   - CA 🇨🇦 | @Raydikalx | 735E00
   - CA 🇨🇦 | @Raydikalx | E3C089
   - CA 🇨🇦 | @Raydikalx | D70668
-  - CA 🇨🇦 | @Raydikalx | 668CCB
-  - CA 🇨🇦 | @Raydikalx | CCD0F3
-  - CA 🇨🇦 | @Raydikalx | E8E89B
-  - CA 🇨🇦 | @Raydikalx | 999EB2
-  - CA 🇨🇦 | @Raydikalx | AF86F8
-  - CA 🇨🇦 | @Raydikalx | 2FA295
-  - CA 🇨🇦 | @Raydikalx | 460DC2
-  - CA 🇨🇦 | @Raydikalx | 2B114C
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇮🇷 Иран
+  name: 🇮🇷 Иран авто
   proxies:
   - IR 🇮🇷 | @Raydikalx | 8FE820
   - IR 🇮🇷 | @Raydikalx | 06A30A
@@ -22688,21 +20121,11 @@ proxy-groups:
   - IR 🇮🇷 | @Raydikalx | 0BB413
   - IR 🇮🇷 | @Raydikalx | C9A932
   - IR 🇮🇷 | @Raydikalx | 080A58
-  - IR 🇮🇷 | @Raydikalx | A4E05C
-  - IR 🇮🇷 | @Raydikalx | 2736FB
-  - IR 🇮🇷 | @Raydikalx | 36FBB6
-  - IR 🇮🇷 | @Raydikalx | D50369
-  - IR 🇮🇷 | @Raydikalx | 841547
-  - IR 🇮🇷 | @Raydikalx | BB5824
-  - IR 🇮🇷 | @Raydikalx | 185E1F
-  - IR 🇮🇷 | @Raydikalx | 090CF4
-  - IR 🇮🇷 | @Raydikalx | DC480A
-  - IR 🇮🇷 | @Raydikalx | D97BD3
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇷🇺 Россия
+  name: 🇷🇺 Россия авто
   proxies:
   - RU 🇷🇺 | @Raydikalx | 1789FC
   - RU 🇷🇺 | @Raydikalx | F89366
@@ -22754,21 +20177,11 @@ proxy-groups:
   - RU 🇷🇺 | @Raydikalx | 77BE9F
   - RU 🇷🇺 | @Raydikalx | 39F8A5
   - RU 🇷🇺 | @Raydikalx | 4512A6
-  - RU 🇷🇺 | @Raydikalx | 5BFA83
-  - RU 🇷🇺 | @Raydikalx | F9CF54
-  - RU 🇷🇺 | @Raydikalx | BD8123
-  - RU 🇷🇺 | @Raydikalx | D6127A
-  - RU 🇷🇺 | @Raydikalx | CCA868
-  - RU 🇷🇺 | @Raydikalx | EA02DD
-  - RU 🇷🇺 | @Raydikalx | 602A8E
-  - RU 🇷🇺 | @Raydikalx | 1944C9
-  - RU 🇷🇺 | @Raydikalx | 6D01DF
-  - RU 🇷🇺 | @Raydikalx | 3C2856
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🌐 Глобальные
+  name: 🌐 Глобальные авто
   proxies:
   - Global 🌐 | @Raydikalx | 21803A
   - Global 🌐 | @Raydikalx | E7FA9C
@@ -22820,40 +20233,21 @@ proxy-groups:
   - Global 🌐 | @Raydikalx | 46464C
   - Global 🌐 | @Raydikalx | BB933B
   - Global 🌐 | @Raydikalx | 6200E5
-  - Global 🌐 | @Raydikalx | C9DCC7
-  - Global 🌐 | @Raydikalx | A9DB48
-  - Global 🌐 | @Raydikalx | B3931D
-  - Global 🌐 | @Raydikalx | 04D646
-  - Global 🌐 | @Raydikalx | 0CDA1B
-  - Global 🌐 | @Raydikalx | AD7D0E
-  - Global 🌐 | @Raydikalx | B1A462
-  - Global 🌐 | @Raydikalx | 8F480A
-  - Global 🌐 | @Raydikalx | 0B3710
-  - Global 🌐 | @Raydikalx | EA7F02
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇸🇬 Сингапур
+  name: 🇸🇬 Сингапур авто
   proxies:
   - SG 🇸🇬 | @Raydikalx | 562461
-  - SG 🇸🇬 | @Raydikalx | E1ED10
   - SG 🇸🇬 | @Raydikalx | EA55E0
-  - SG 🇸🇬 | @Raydikalx | 884F25
   - SG 🇸🇬 | @Raydikalx | 2862D0
   - SG 🇸🇬 | @Raydikalx | 1B824A
   - SG 🇸🇬 | @Raydikalx | A37693
-  - SG 🇸🇬 | @Raydikalx | 25893E
-  - SG 🇸🇬 | @Raydikalx | B02874
-  - SG 🇸🇬 | @Raydikalx | 87D909
   - SG 🇸🇬 | @Raydikalx | 8064EC
   - SG 🇸🇬 | @Raydikalx | BFDB19
-  - SG 🇸🇬 | @Raydikalx | 28069C
-  - SG 🇸🇬 | @Raydikalx | BAC0A5
   - SG 🇸🇬 | @Raydikalx | E05C49
   - SG 🇸🇬 | @Raydikalx | 4491FF
-  - SG 🇸🇬 | @Raydikalx | B6FAD8
-  - SG 🇸🇬 | @Raydikalx | 6B8498
   - SG 🇸🇬 | @Raydikalx | E1886A
   - SG 🇸🇬 | @Raydikalx | 0E20D1
   - SG 🇸🇬 | @Raydikalx | 10CC7C
@@ -22864,7 +20258,6 @@ proxy-groups:
   - SG 🇸🇬 | @Raydikalx | EBDDB4
   - SG 🇸🇬 | @Raydikalx | 704671
   - SG 🇸🇬 | @Raydikalx | 8855E0
-  - SG 🇸🇬 | @Raydikalx | AB9918
   - SG 🇸🇬 | @Raydikalx | 36F9C2
   - SG 🇸🇬 | @Raydikalx | 1BCF09
   - SG 🇸🇬 | @Raydikalx | E85AA4
@@ -22876,6 +20269,7 @@ proxy-groups:
   - SG 🇸🇬 | @Raydikalx | 684BF5
   - SG 🇸🇬 | @Raydikalx | 78BD3D
   - SG 🇸🇬 | @Raydikalx | 0437BE
+  - SG 🇸🇬 | @Raydikalx | 417B0D
   - SG 🇸🇬 | @Raydikalx | 7D3A0B
   - SG 🇸🇬 | @Raydikalx | A2EE2C
   - SG 🇸🇬 | @Raydikalx | BF72AC
@@ -22885,7 +20279,7 @@ proxy-groups:
   - SG 🇸🇬 | @Raydikalx | 160183
   - SG 🇸🇬 | @Raydikalx | 842EB6
   - SG 🇸🇬 | @Raydikalx | ECF4CE
-  - SG 🇸🇬 | @Raydikalx | 49B649
+  - SG 🇸🇬 | @Raydikalx | 9BF34E
   - SG 🇸🇬 | @Raydikalx | 0DD43D
   - SG 🇸🇬 | @Raydikalx | 296B29
   - SG 🇸🇬 | @Raydikalx | 608366
@@ -22895,12 +20289,11 @@ proxy-groups:
   - SG 🇸🇬 | @Raydikalx | CDC490
   - SG 🇸🇬 | @Raydikalx | D3DD44
   - SG 🇸🇬 | @Raydikalx | 38D053
-  - SG 🇸🇬 | @Raydikalx | DC5407
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇸🇪 Швеция
+  name: 🇸🇪 Швеция авто
   proxies:
   - SE 🇸🇪 | @Raydikalx | 0DCA3F
   - SE 🇸🇪 | @Raydikalx | A885D4
@@ -22912,7 +20305,6 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 4E5052
   - SE 🇸🇪 | @Raydikalx | 17FFDA
   - SE 🇸🇪 | @Raydikalx | 7EC4F6
-  - SE 🇸🇪 | @Raydikalx | 5916F2
   - SE 🇸🇪 | @Raydikalx | 8890FC
   - SE 🇸🇪 | @Raydikalx | 99C741
   - SE 🇸🇪 | @Raydikalx | 3C00A5
@@ -22953,51 +20345,29 @@ proxy-groups:
   - SE 🇸🇪 | @Raydikalx | 44419C
   - SE 🇸🇪 | @Raydikalx | F15A9D
   - SE 🇸🇪 | @Raydikalx | 24A9A4
-  - SE 🇸🇪 | @Raydikalx | 0B5022
-  - SE 🇸🇪 | @Raydikalx | DB7B2E
-  - SE 🇸🇪 | @Raydikalx | 325815
-  - SE 🇸🇪 | @Raydikalx | 23DBEE
-  - SE 🇸🇪 | @Raydikalx | 03BB59
-  - SE 🇸🇪 | @Raydikalx | 40E0FF
-  - SE 🇸🇪 | @Raydikalx | D6D3B1
-  - SE 🇸🇪 | @Raydikalx | 33EBBC
-  - SE 🇸🇪 | @Raydikalx | A92798
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇯🇵 Япония
+  name: 🇯🇵 Япония авто
   proxies:
   - JP 🇯🇵 | @Raydikalx | CADA5C
   - JP 🇯🇵 | @Raydikalx | 4BB22B
-  - JP 🇯🇵 | @Raydikalx | FF4D1B
   - JP 🇯🇵 | @Raydikalx | BD023F
   - JP 🇯🇵 | @Raydikalx | 55B863
   - JP 🇯🇵 | @Raydikalx | 04EB8D
   - JP 🇯🇵 | @Raydikalx | 1F1F05
   - JP 🇯🇵 | @Raydikalx | AE8501
-  - JP 🇯🇵 | @Raydikalx | 41974C
-  - JP 🇯🇵 | @Raydikalx | 897FE2
+  - JP 🇯🇵 | @Raydikalx | 2671D7
   - JP 🇯🇵 | @Raydikalx | CDF196
   - JP 🇯🇵 | @Raydikalx | 99E83C
-  - JP 🇯🇵 | @Raydikalx | F666C6
   - JP 🇯🇵 | @Raydikalx | D9A12C
-  - JP 🇯🇵 | @Raydikalx | D68081
-  - JP 🇯🇵 | @Raydikalx | DD482C
-  - JP 🇯🇵 | @Raydikalx | 220E71
-  - JP 🇯🇵 | @Raydikalx | 2E5748
-  - JP 🇯🇵 | @Raydikalx | A6BF46
   - JP 🇯🇵 | @Raydikalx | 3BCB69
-  - JP 🇯🇵 | @Raydikalx | C34866
   - JP 🇯🇵 | @Raydikalx | 5FE767
   - JP 🇯🇵 | @Raydikalx | 1CD8CC
   - JP 🇯🇵 | @Raydikalx | 355116
-  - JP 🇯🇵 | @Raydikalx | 12CA47
   - JP 🇯🇵 | @Raydikalx | 80E313
-  - JP 🇯🇵 | @Raydikalx | 89A2A2
-  - JP 🇯🇵 | @Raydikalx | EE41A8
   - JP 🇯🇵 | @Raydikalx | B3A7A1
-  - JP 🇯🇵 | @Raydikalx | 1EF7F1
   - JP 🇯🇵 | @Raydikalx | DF6400
   - JP 🇯🇵 | @Raydikalx | 88BAA7
   - JP 🇯🇵 | @Raydikalx | CEDBEE
@@ -23012,27 +20382,30 @@ proxy-groups:
   - JP 🇯🇵 | @Raydikalx | BB4A82
   - JP 🇯🇵 | @Raydikalx | B5851B
   - JP 🇯🇵 | @Raydikalx | E6FE7D
-  - JP 🇯🇵 | @Raydikalx | F554AD
   - JP 🇯🇵 | @Raydikalx | 43302E
   - JP 🇯🇵 | @Raydikalx | 4A0C02
   - JP 🇯🇵 | @Raydikalx | 1481BE
-  - JP 🇯🇵 | @Raydikalx | 715FDC
   - JP 🇯🇵 | @Raydikalx | BB3AD6
   - JP 🇯🇵 | @Raydikalx | 556F55
   - JP 🇯🇵 | @Raydikalx | 51D70B
   - JP 🇯🇵 | @Raydikalx | 9FBC75
   - JP 🇯🇵 | @Raydikalx | F13930
-  - JP 🇯🇵 | @Raydikalx | E81DC0
   - JP 🇯🇵 | @Raydikalx | 6A3E30
   - JP 🇯🇵 | @Raydikalx | 36F42C
   - JP 🇯🇵 | @Raydikalx | EC5E49
   - JP 🇯🇵 | @Raydikalx | 24274E
   - JP 🇯🇵 | @Raydikalx | 528814
+  - JP 🇯🇵 | @Raydikalx | 0A4EFE
+  - JP 🇯🇵 | @Raydikalx | 2EC390
+  - JP 🇯🇵 | @Raydikalx | 78F51C
+  - JP 🇯🇵 | @Raydikalx | 389011
+  - JP 🇯🇵 | @Raydikalx | F54808
+  - JP 🇯🇵 | @Raydikalx | E4117E
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇫🇮 Финляндия
+  name: 🇫🇮 Финляндия авто
   proxies:
   - FI 🇫🇮 | @Raydikalx | D34A3F
   - FI 🇫🇮 | @Raydikalx | A5D1E1
@@ -23043,7 +20416,7 @@ proxy-groups:
   - FI 🇫🇮 | @Raydikalx | 456C6A
   - FI 🇫🇮 | @Raydikalx | 315FA2
   - FI 🇫🇮 | @Raydikalx | E71624
-  - FI 🇫🇮 | @Raydikalx | 0D3D32
+  - FI 🇫🇮 | @Raydikalx | 6337D2
   - FI 🇫🇮 | @Raydikalx | C4DEED
   - FI 🇫🇮 | @Raydikalx | 9CDAC1
   - FI 🇫🇮 | @Raydikalx | 3394B4
@@ -23084,21 +20457,11 @@ proxy-groups:
   - FI 🇫🇮 | @Raydikalx | 537AB3
   - FI 🇫🇮 | @Raydikalx | 4F62BD
   - FI 🇫🇮 | @Raydikalx | C62404
-  - FI 🇫🇮 | @Raydikalx | 312903
-  - FI 🇫🇮 | @Raydikalx | E73895
-  - FI 🇫🇮 | @Raydikalx | 168AAF
-  - FI 🇫🇮 | @Raydikalx | 503BC7
-  - FI 🇫🇮 | @Raydikalx | AA64C8
-  - FI 🇫🇮 | @Raydikalx | 6BC96D
-  - FI 🇫🇮 | @Raydikalx | B1CC18
-  - FI 🇫🇮 | @Raydikalx | 2725B5
-  - FI 🇫🇮 | @Raydikalx | 24C901
-  - FI 🇫🇮 | @Raydikalx | FF1E76
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇮🇹 Италия
+  name: 🇮🇹 Италия авто
   proxies:
   - IT 🇮🇹 | @Raydikalx | D8F208
   - IT 🇮🇹 | @Raydikalx | C5ECEE
@@ -23107,7 +20470,6 @@ proxy-groups:
   - IT 🇮🇹 | @Raydikalx | 6F2783
   - IT 🇮🇹 | @Raydikalx | EF4157
   - IT 🇮🇹 | @Raydikalx | 8CB663
-  - IT 🇮🇹 | @Raydikalx | B008EC
   - IT 🇮🇹 | @Raydikalx | D2083D
   - IT 🇮🇹 | @Raydikalx | 68D0B8
   - IT 🇮🇹 | @Raydikalx | D95AB2
@@ -23151,86 +20513,11 @@ proxy-groups:
   - IT 🇮🇹 | @Raydikalx | 99771D
   - IT 🇮🇹 | @Raydikalx | 2B0DD2
   - IT 🇮🇹 | @Raydikalx | DCFD08
-  - IT 🇮🇹 | @Raydikalx | 5A1DD6
-  - IT 🇮🇹 | @Raydikalx | AF24F5
-  - IT 🇮🇹 | @Raydikalx | F413A5
-  - IT 🇮🇹 | @Raydikalx | F44FCC
-  - IT 🇮🇹 | @Raydikalx | EEE957
-  - IT 🇮🇹 | @Raydikalx | 264378
-  - IT 🇮🇹 | @Raydikalx | 288218
-  - IT 🇮🇹 | @Raydikalx | 04942C
-  - IT 🇮🇹 | @Raydikalx | E26905
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇨🇭 Швейцария
-  proxies:
-  - CH 🇨🇭 | @Raydikalx | 710F46
-  - CH 🇨🇭 | @Raydikalx | 1F353B
-  - CH 🇨🇭 | @Raydikalx | 8F1320
-  - CH 🇨🇭 | @Raydikalx | 689381
-  - CH 🇨🇭 | @Raydikalx | 41A417
-  - CH 🇨🇭 | @Raydikalx | 1E368C
-  - CH 🇨🇭 | @Raydikalx | D2E6EE
-  - CH 🇨🇭 | @Raydikalx | 0B5D7C
-  - CH 🇨🇭 | @Raydikalx | 2E8275
-  - CH 🇨🇭 | @Raydikalx | 5747A6
-  - CH 🇨🇭 | @Raydikalx | 2222D7
-  - CH 🇨🇭 | @Raydikalx | FA5A7C
-  - CH 🇨🇭 | @Raydikalx | 0BBA6D
-  - CH 🇨🇭 | @Raydikalx | 0E6BFA
-  - CH 🇨🇭 | @Raydikalx | 822CF6
-  - CH 🇨🇭 | @Raydikalx | 749FD6
-  - CH 🇨🇭 | @Raydikalx | 44684A
-  - CH 🇨🇭 | @Raydikalx | CBA2D1
-  - CH 🇨🇭 | @Raydikalx | 2670CE
-  - CH 🇨🇭 | @Raydikalx | 763B1C
-  - CH 🇨🇭 | @Raydikalx | E98706
-  - CH 🇨🇭 | @Raydikalx | A86D7B
-  - CH 🇨🇭 | @Raydikalx | 227FEE
-  - CH 🇨🇭 | @Raydikalx | 3CDC04
-  - CH 🇨🇭 | @Raydikalx | CA98B8
-  - CH 🇨🇭 | @Raydikalx | C50788
-  - CH 🇨🇭 | @Raydikalx | 8F0B6A
-  - CH 🇨🇭 | @Raydikalx | 4996B1
-  - CH 🇨🇭 | @Raydikalx | 38E09A
-  - CH 🇨🇭 | @Raydikalx | CE790A
-  - CH 🇨🇭 | @Raydikalx | A63C24
-  - CH 🇨🇭 | @Raydikalx | 6D816B
-  - CH 🇨🇭 | @Raydikalx | AE1E69
-  - CH 🇨🇭 | @Raydikalx | 812F6D
-  - CH 🇨🇭 | @Raydikalx | 68B652
-  - CH 🇨🇭 | @Raydikalx | 91BA5E
-  - CH 🇨🇭 | @Raydikalx | 96914E
-  - CH 🇨🇭 | @Raydikalx | 409DFE
-  - CH 🇨🇭 | @Raydikalx | 0F0B25
-  - CH 🇨🇭 | @Raydikalx | BEF54D
-  - CH 🇨🇭 | @Raydikalx | 3369FD
-  - CH 🇨🇭 | @Raydikalx | 1E10C5
-  - CH 🇨🇭 | @Raydikalx | A80DAC
-  - CH 🇨🇭 | @Raydikalx | 309588
-  - CH 🇨🇭 | @Raydikalx | 8B02E8
-  - CH 🇨🇭 | @Raydikalx | 893235
-  - CH 🇨🇭 | @Raydikalx | 638F55
-  - CH 🇨🇭 | @Raydikalx | AF8414
-  - CH 🇨🇭 | @Raydikalx | 6549A5
-  - CH 🇨🇭 | @Raydikalx | F163E9
-  - CH 🇨🇭 | @Raydikalx | 3EA9E3
-  - CH 🇨🇭 | @Raydikalx | 2EDA69
-  - CH 🇨🇭 | @Raydikalx | 2F7A98
-  - CH 🇨🇭 | @Raydikalx | 84F5F0
-  - CH 🇨🇭 | @Raydikalx | 7516E7
-  - CH 🇨🇭 | @Raydikalx | 38106B
-  - CH 🇨🇭 | @Raydikalx | D518A6
-  - CH 🇨🇭 | @Raydikalx | 7922B8
-  - CH 🇨🇭 | @Raydikalx | A1BF9F
-  - CH 🇨🇭 | @Raydikalx | 01C6F5
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇵🇱 Польша
+  name: 🇵🇱 Польша авто
   proxies:
   - PL 🇵🇱 | @Raydikalx | 668B1D
   - PL 🇵🇱 | @Raydikalx | 9BED5E
@@ -23282,21 +20569,67 @@ proxy-groups:
   - PL 🇵🇱 | @Raydikalx | 6FDF8F
   - PL 🇵🇱 | @Raydikalx | 6BF23D
   - PL 🇵🇱 | @Raydikalx | CA94AF
-  - PL 🇵🇱 | @Raydikalx | 3A9BF4
-  - PL 🇵🇱 | @Raydikalx | 53A825
-  - PL 🇵🇱 | @Raydikalx | 675BE4
-  - PL 🇵🇱 | @Raydikalx | AE0005
-  - PL 🇵🇱 | @Raydikalx | EF5B6B
-  - PL 🇵🇱 | @Raydikalx | 2C1403
-  - PL 🇵🇱 | @Raydikalx | 2332B2
-  - PL 🇵🇱 | @Raydikalx | 2581F2
-  - PL 🇵🇱 | @Raydikalx | BAFFFD
-  - PL 🇵🇱 | @Raydikalx | 68DBEE
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇪🇸 Испания
+  name: 🇨🇭 Швейцария авто
+  proxies:
+  - CH 🇨🇭 | @Raydikalx | 710F46
+  - CH 🇨🇭 | @Raydikalx | 1F353B
+  - CH 🇨🇭 | @Raydikalx | 8F1320
+  - CH 🇨🇭 | @Raydikalx | 689381
+  - CH 🇨🇭 | @Raydikalx | 41A417
+  - CH 🇨🇭 | @Raydikalx | 1E368C
+  - CH 🇨🇭 | @Raydikalx | D2E6EE
+  - CH 🇨🇭 | @Raydikalx | 0B5D7C
+  - CH 🇨🇭 | @Raydikalx | 5747A6
+  - CH 🇨🇭 | @Raydikalx | 2222D7
+  - CH 🇨🇭 | @Raydikalx | FA5A7C
+  - CH 🇨🇭 | @Raydikalx | 0BBA6D
+  - CH 🇨🇭 | @Raydikalx | 0E6BFA
+  - CH 🇨🇭 | @Raydikalx | 749FD6
+  - CH 🇨🇭 | @Raydikalx | 44684A
+  - CH 🇨🇭 | @Raydikalx | 2670CE
+  - CH 🇨🇭 | @Raydikalx | 763B1C
+  - CH 🇨🇭 | @Raydikalx | E98706
+  - CH 🇨🇭 | @Raydikalx | A86D7B
+  - CH 🇨🇭 | @Raydikalx | 227FEE
+  - CH 🇨🇭 | @Raydikalx | 3CDC04
+  - CH 🇨🇭 | @Raydikalx | CA98B8
+  - CH 🇨🇭 | @Raydikalx | C50788
+  - CH 🇨🇭 | @Raydikalx | 8F0B6A
+  - CH 🇨🇭 | @Raydikalx | 4996B1
+  - CH 🇨🇭 | @Raydikalx | 38E09A
+  - CH 🇨🇭 | @Raydikalx | CE790A
+  - CH 🇨🇭 | @Raydikalx | A63C24
+  - CH 🇨🇭 | @Raydikalx | 6D816B
+  - CH 🇨🇭 | @Raydikalx | AE1E69
+  - CH 🇨🇭 | @Raydikalx | 812F6D
+  - CH 🇨🇭 | @Raydikalx | 68B652
+  - CH 🇨🇭 | @Raydikalx | 91BA5E
+  - CH 🇨🇭 | @Raydikalx | 96914E
+  - CH 🇨🇭 | @Raydikalx | 409DFE
+  - CH 🇨🇭 | @Raydikalx | 0F0B25
+  - CH 🇨🇭 | @Raydikalx | BEF54D
+  - CH 🇨🇭 | @Raydikalx | 3369FD
+  - CH 🇨🇭 | @Raydikalx | 1E10C5
+  - CH 🇨🇭 | @Raydikalx | A80DAC
+  - CH 🇨🇭 | @Raydikalx | 309588
+  - CH 🇨🇭 | @Raydikalx | 8B02E8
+  - CH 🇨🇭 | @Raydikalx | 893235
+  - CH 🇨🇭 | @Raydikalx | 638F55
+  - CH 🇨🇭 | @Raydikalx | AF8414
+  - CH 🇨🇭 | @Raydikalx | 6549A5
+  - CH 🇨🇭 | @Raydikalx | F163E9
+  - CH 🇨🇭 | @Raydikalx | 3EA9E3
+  - CH 🇨🇭 | @Raydikalx | 2EDA69
+  - CH 🇨🇭 | @Raydikalx | 2F7A98
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇪🇸 Испания авто
   proxies:
   - ES 🇪🇸 | @Raydikalx | 0C90AA
   - ES 🇪🇸 | @Raydikalx | 1F2750
@@ -23342,27 +20675,17 @@ proxy-groups:
   - ES 🇪🇸 | @Raydikalx | E9BA7B
   - ES 🇪🇸 | @Raydikalx | 3945C9
   - ES 🇪🇸 | @Raydikalx | 43267B
-  - ES 🇪🇸 | @Raydikalx | DEF8AF
+  - ES 🇪🇸 | @Raydikalx | 6B0A71
   - ES 🇪🇸 | @Raydikalx | AFAE86
   - ES 🇪🇸 | @Raydikalx | 9786D4
   - ES 🇪🇸 | @Raydikalx | C7B72C
   - ES 🇪🇸 | @Raydikalx | D651F3
   - ES 🇪🇸 | @Raydikalx | B84D57
-  - ES 🇪🇸 | @Raydikalx | 880678
-  - ES 🇪🇸 | @Raydikalx | B2BAE4
-  - ES 🇪🇸 | @Raydikalx | 864A2B
-  - ES 🇪🇸 | @Raydikalx | 4A6633
-  - ES 🇪🇸 | @Raydikalx | AC97E6
-  - ES 🇪🇸 | @Raydikalx | EF1C21
-  - ES 🇪🇸 | @Raydikalx | F19C26
-  - ES 🇪🇸 | @Raydikalx | 01F934
-  - ES 🇪🇸 | @Raydikalx | 8402ED
-  - ES 🇪🇸 | @Raydikalx | 160A02
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇹🇷 Турция
+  name: 🇹🇷 Турция авто
   proxies:
   - TR 🇹🇷 | @Raydikalx | 10C884
   - TR 🇹🇷 | @Raydikalx | EA3F0C
@@ -23379,6 +20702,7 @@ proxy-groups:
   - TR 🇹🇷 | @Raydikalx | D169A0
   - TR 🇹🇷 | @Raydikalx | EE6E9C
   - TR 🇹🇷 | @Raydikalx | 299EDF
+  - TR 🇹🇷 | @Raydikalx | 61176C
   - TR 🇹🇷 | @Raydikalx | 940B30
   - TR 🇹🇷 | @Raydikalx | CE2761
   - TR 🇹🇷 | @Raydikalx | 301984
@@ -23413,88 +20737,11 @@ proxy-groups:
   - TR 🇹🇷 | @Raydikalx | F5C254
   - TR 🇹🇷 | @Raydikalx | 70DA06
   - TR 🇹🇷 | @Raydikalx | 996B92
-  - TR 🇹🇷 | @Raydikalx | 89F5EA
-  - TR 🇹🇷 | @Raydikalx | C4E048
-  - TR 🇹🇷 | @Raydikalx | 123B45
-  - TR 🇹🇷 | @Raydikalx | F08853
-  - TR 🇹🇷 | @Raydikalx | 206E7A
-  - TR 🇹🇷 | @Raydikalx | 299089
-  - TR 🇹🇷 | @Raydikalx | D9CD3B
-  - TR 🇹🇷 | @Raydikalx | 94EE1B
-  - TR 🇹🇷 | @Raydikalx | B5B2CB
-  - TR 🇹🇷 | @Raydikalx | DC7ACD
-  - TR 🇹🇷 | @Raydikalx | 85DACE
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇧🇪 Бельгия
-  proxies:
-  - BE 🇧🇪 | @Raydikalx | 2F3D33
-  - BE 🇧🇪 | @Raydikalx | 2C12CF
-  - BE 🇧🇪 | @Raydikalx | 796F79
-  - BE 🇧🇪 | @Raydikalx | D4C931
-  - BE 🇧🇪 | @Raydikalx | C05FA0
-  - BE 🇧🇪 | @Raydikalx | 48543F
-  - BE 🇧🇪 | @Raydikalx | 6EC9C4
-  - BE 🇧🇪 | @Raydikalx | B5DC74
-  - BE 🇧🇪 | @Raydikalx | 958E08
-  - BE 🇧🇪 | @Raydikalx | C495AB
-  - BE 🇧🇪 | @Raydikalx | E09748
-  - BE 🇧🇪 | @Raydikalx | 856119
-  - BE 🇧🇪 | @Raydikalx | C57D76
-  - BE 🇧🇪 | @Raydikalx | F145C3
-  - BE 🇧🇪 | @Raydikalx | 4D95FF
-  - BE 🇧🇪 | @Raydikalx | EAB477
-  - BE 🇧🇪 | @Raydikalx | 6A1C47
-  - BE 🇧🇪 | @Raydikalx | D80053
-  - BE 🇧🇪 | @Raydikalx | 565563
-  - BE 🇧🇪 | @Raydikalx | CC0945
-  - BE 🇧🇪 | @Raydikalx | F674F0
-  - BE 🇧🇪 | @Raydikalx | 1950F3
-  - BE 🇧🇪 | @Raydikalx | 4BA1F4
-  - BE 🇧🇪 | @Raydikalx | 8BC1B3
-  - BE 🇧🇪 | @Raydikalx | 46313C
-  - BE 🇧🇪 | @Raydikalx | 69377E
-  - BE 🇧🇪 | @Raydikalx | 457A33
-  - BE 🇧🇪 | @Raydikalx | DEC4C4
-  - BE 🇧🇪 | @Raydikalx | C04DAA
-  - BE 🇧🇪 | @Raydikalx | 8417D8
-  - BE 🇧🇪 | @Raydikalx | A56DA1
-  - BE 🇧🇪 | @Raydikalx | 6AE861
-  - BE 🇧🇪 | @Raydikalx | F2369F
-  - BE 🇧🇪 | @Raydikalx | 1C501C
-  - BE 🇧🇪 | @Raydikalx | 48151B
-  - BE 🇧🇪 | @Raydikalx | B75D20
-  - BE 🇧🇪 | @Raydikalx | D5D699
-  - BE 🇧🇪 | @Raydikalx | E9F923
-  - BE 🇧🇪 | @Raydikalx | 4FED4B
-  - BE 🇧🇪 | @Raydikalx | D3DF36
-  - BE 🇧🇪 | @Raydikalx | 561B09
-  - BE 🇧🇪 | @Raydikalx | 71DEC3
-  - BE 🇧🇪 | @Raydikalx | A5D48F
-  - BE 🇧🇪 | @Raydikalx | D9062D
-  - BE 🇧🇪 | @Raydikalx | 1E8FBA
-  - BE 🇧🇪 | @Raydikalx | 1F440B
-  - BE 🇧🇪 | @Raydikalx | A0E750
-  - BE 🇧🇪 | @Raydikalx | AFD0C5
-  - BE 🇧🇪 | @Raydikalx | 7F68DC
-  - BE 🇧🇪 | @Raydikalx | 1BC84B
-  - BE 🇧🇪 | @Raydikalx | 2066E0
-  - BE 🇧🇪 | @Raydikalx | 884123
-  - BE 🇧🇪 | @Raydikalx | 3483B1
-  - BE 🇧🇪 | @Raydikalx | 200BED
-  - BE 🇧🇪 | @Raydikalx | B2812E
-  - BE 🇧🇪 | @Raydikalx | 2FD2B8
-  - BE 🇧🇪 | @Raydikalx | 89308E
-  - BE 🇧🇪 | @Raydikalx | 72B743
-  - BE 🇧🇪 | @Raydikalx | 0A59AF
-  - BE 🇧🇪 | @Raydikalx | FD3050
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇮🇪 Ирландия
+  name: 🇮🇪 Ирландия авто
   proxies:
   - IE 🇮🇪 | @Raydikalx | 14B933
   - IE 🇮🇪 | @Raydikalx | F895B4
@@ -23546,21 +20793,11 @@ proxy-groups:
   - IE 🇮🇪 | @Raydikalx | E6DF28
   - IE 🇮🇪 | @Raydikalx | 1BD548
   - IE 🇮🇪 | @Raydikalx | 1DE36A
-  - IE 🇮🇪 | @Raydikalx | 0A0811
-  - IE 🇮🇪 | @Raydikalx | 4184EE
-  - IE 🇮🇪 | @Raydikalx | 136EB0
-  - IE 🇮🇪 | @Raydikalx | FBDDA9
-  - IE 🇮🇪 | @Raydikalx | 85100A
-  - IE 🇮🇪 | @Raydikalx | 00232C
-  - IE 🇮🇪 | @Raydikalx | E5FC4F
-  - IE 🇮🇪 | @Raydikalx | B7CC3E
-  - IE 🇮🇪 | @Raydikalx | AC2D6E
-  - IE 🇮🇪 | @Raydikalx | A7EE46
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇭🇰 Гонконг
+  name: 🇭🇰 Гонконг авто
   proxies:
   - HK 🇭🇰 | @Raydikalx | E6A2D1
   - HK 🇭🇰 | @Raydikalx | 9C5DA8
@@ -23612,24 +20849,71 @@ proxy-groups:
   - HK 🇭🇰 | @Raydikalx | 0BCB4A
   - HK 🇭🇰 | @Raydikalx | E2B1CC
   - HK 🇭🇰 | @Raydikalx | 1893EC
-  - HK 🇭🇰 | @Raydikalx | 144987
-  - HK 🇭🇰 | @Raydikalx | 41F631
-  - HK 🇭🇰 | @Raydikalx | 065FA6
-  - HK 🇭🇰 | @Raydikalx | C1CAF5
-  - HK 🇭🇰 | @Raydikalx | 9CF2DB
-  - HK 🇭🇰 | @Raydikalx | EF49D0
-  - HK 🇭🇰 | @Raydikalx | F73285
-  - HK 🇭🇰 | @Raydikalx | 8AE0BC
-  - HK 🇭🇰 | @Raydikalx | 8688D1
-  - HK 🇭🇰 | @Raydikalx | F5E9FC
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇰🇷 Корея
+  name: 🇧🇪 Бельгия авто
+  proxies:
+  - BE 🇧🇪 | @Raydikalx | 2F3D33
+  - BE 🇧🇪 | @Raydikalx | 2C12CF
+  - BE 🇧🇪 | @Raydikalx | C495AB
+  - BE 🇧🇪 | @Raydikalx | E09748
+  - BE 🇧🇪 | @Raydikalx | C57D76
+  - BE 🇧🇪 | @Raydikalx | F145C3
+  - BE 🇧🇪 | @Raydikalx | EAB477
+  - BE 🇧🇪 | @Raydikalx | 6A1C47
+  - BE 🇧🇪 | @Raydikalx | D80053
+  - BE 🇧🇪 | @Raydikalx | 565563
+  - BE 🇧🇪 | @Raydikalx | CC0945
+  - BE 🇧🇪 | @Raydikalx | F674F0
+  - BE 🇧🇪 | @Raydikalx | 1950F3
+  - BE 🇧🇪 | @Raydikalx | 4BA1F4
+  - BE 🇧🇪 | @Raydikalx | 8BC1B3
+  - BE 🇧🇪 | @Raydikalx | 46313C
+  - BE 🇧🇪 | @Raydikalx | 69377E
+  - BE 🇧🇪 | @Raydikalx | 457A33
+  - BE 🇧🇪 | @Raydikalx | DEC4C4
+  - BE 🇧🇪 | @Raydikalx | C04DAA
+  - BE 🇧🇪 | @Raydikalx | 8417D8
+  - BE 🇧🇪 | @Raydikalx | A56DA1
+  - BE 🇧🇪 | @Raydikalx | 6AE861
+  - BE 🇧🇪 | @Raydikalx | F2369F
+  - BE 🇧🇪 | @Raydikalx | 470638
+  - BE 🇧🇪 | @Raydikalx | 48151B
+  - BE 🇧🇪 | @Raydikalx | B75D20
+  - BE 🇧🇪 | @Raydikalx | D5D699
+  - BE 🇧🇪 | @Raydikalx | E9F923
+  - BE 🇧🇪 | @Raydikalx | 4FED4B
+  - BE 🇧🇪 | @Raydikalx | D3DF36
+  - BE 🇧🇪 | @Raydikalx | 561B09
+  - BE 🇧🇪 | @Raydikalx | 71DEC3
+  - BE 🇧🇪 | @Raydikalx | A5D48F
+  - BE 🇧🇪 | @Raydikalx | 103941
+  - BE 🇧🇪 | @Raydikalx | D9062D
+  - BE 🇧🇪 | @Raydikalx | 1E8FBA
+  - BE 🇧🇪 | @Raydikalx | 1F440B
+  - BE 🇧🇪 | @Raydikalx | A0E750
+  - BE 🇧🇪 | @Raydikalx | AFD0C5
+  - BE 🇧🇪 | @Raydikalx | 7F68DC
+  - BE 🇧🇪 | @Raydikalx | 1BC84B
+  - BE 🇧🇪 | @Raydikalx | 2066E0
+  - BE 🇧🇪 | @Raydikalx | 884123
+  - BE 🇧🇪 | @Raydikalx | 3483B1
+  - BE 🇧🇪 | @Raydikalx | 200BED
+  - BE 🇧🇪 | @Raydikalx | B2812E
+  - BE 🇧🇪 | @Raydikalx | 2FD2B8
+  - BE 🇧🇪 | @Raydikalx | 89308E
+  - BE 🇧🇪 | @Raydikalx | 72B743
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇰🇷 Корея авто
   proxies:
   - KR 🇰🇷 | @Raydikalx | A88C94
   - KR 🇰🇷 | @Raydikalx | 164261
+  - KR 🇰🇷 | @Raydikalx | 252DA8
   - KR 🇰🇷 | @Raydikalx | 7B7505
   - KR 🇰🇷 | @Raydikalx | 308A49
   - KR 🇰🇷 | @Raydikalx | AE27EC
@@ -23638,6 +20922,7 @@ proxy-groups:
   - KR 🇰🇷 | @Raydikalx | 024A12
   - KR 🇰🇷 | @Raydikalx | 05EF78
   - KR 🇰🇷 | @Raydikalx | 68A7BA
+  - KR 🇰🇷 | @Raydikalx | F92BBA
   - KR 🇰🇷 | @Raydikalx | 6FE00B
   - KR 🇰🇷 | @Raydikalx | 2F6C44
   - KR 🇰🇷 | @Raydikalx | 490957
@@ -23648,7 +20933,7 @@ proxy-groups:
   - KR 🇰🇷 | @Raydikalx | F08D3A
   - KR 🇰🇷 | @Raydikalx | E0185D
   - KR 🇰🇷 | @Raydikalx | FC45DD
-  - KR 🇰🇷 | @Raydikalx | 6913F7
+  - KR 🇰🇷 | @Raydikalx | E3B6CD
   - KR 🇰🇷 | @Raydikalx | B37B15
   - KR 🇰🇷 | @Raydikalx | 282A9F
   - KR 🇰🇷 | @Raydikalx | 06F7F0
@@ -23676,33 +20961,15 @@ proxy-groups:
   - KR 🇰🇷 | @Raydikalx | 89BB5D
   - KR 🇰🇷 | @Raydikalx | D82B05
   - KR 🇰🇷 | @Raydikalx | 2927DD
-  - KR 🇰🇷 | @Raydikalx | AA29BD
-  - KR 🇰🇷 | @Raydikalx | A7BFCE
-  - KR 🇰🇷 | @Raydikalx | 4813A3
-  - KR 🇰🇷 | @Raydikalx | D688D6
-  - KR 🇰🇷 | @Raydikalx | 908CCF
-  - KR 🇰🇷 | @Raydikalx | 44866D
-  - KR 🇰🇷 | @Raydikalx | F2EA17
-  - KR 🇰🇷 | @Raydikalx | 0DE87F
-  - KR 🇰🇷 | @Raydikalx | 7E8798
-  - KR 🇰🇷 | @Raydikalx | C1BBF7
-  - KR 🇰🇷 | @Raydikalx | A99D73
-  - KR 🇰🇷 | @Raydikalx | DCBEC5
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇧🇷 Бразилия
+  name: 🇧🇷 Бразилия авто
   proxies:
-  - BR 🇧🇷 | @Raydikalx | DCC010
-  - BR 🇧🇷 | @Raydikalx | EA148D
-  - BR 🇧🇷 | @Raydikalx | AF21D3
   - BR 🇧🇷 | @Raydikalx | C34A6E
   - BR 🇧🇷 | @Raydikalx | A1385C
   - BR 🇧🇷 | @Raydikalx | B47170
-  - BR 🇧🇷 | @Raydikalx | 1AEB89
-  - BR 🇧🇷 | @Raydikalx | 2B9457
-  - BR 🇧🇷 | @Raydikalx | EAC2E0
   - BR 🇧🇷 | @Raydikalx | C00FC6
   - BR 🇧🇷 | @Raydikalx | C3A667
   - BR 🇧🇷 | @Raydikalx | 0DE46D
@@ -23711,11 +20978,10 @@ proxy-groups:
   - BR 🇧🇷 | @Raydikalx | F5A869
   - BR 🇧🇷 | @Raydikalx | BF2105
   - BR 🇧🇷 | @Raydikalx | D2B17F
-  - BR 🇧🇷 | @Raydikalx | 4FC9C4
   - BR 🇧🇷 | @Raydikalx | 1365D5
-  - BR 🇧🇷 | @Raydikalx | 8302E4
+  - BR 🇧🇷 | @Raydikalx | 17A083
   - BR 🇧🇷 | @Raydikalx | 7C4961
-  - BR 🇧🇷 | @Raydikalx | 295996
+  - BR 🇧🇷 | @Raydikalx | F2D92A
   - BR 🇧🇷 | @Raydikalx | C4B4A7
   - BR 🇧🇷 | @Raydikalx | BD5C87
   - BR 🇧🇷 | @Raydikalx | 0CE84C
@@ -23751,19 +21017,15 @@ proxy-groups:
   - BR 🇧🇷 | @Raydikalx | 800D03
   - BR 🇧🇷 | @Raydikalx | A7122E
   - BR 🇧🇷 | @Raydikalx | A2B0D9
-  - BR 🇧🇷 | @Raydikalx | 961205
-  - BR 🇧🇷 | @Raydikalx | A54D0E
-  - BR 🇧🇷 | @Raydikalx | BC16E9
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇪🇪 Эстония
+  name: 🇪🇪 Эстония авто
   proxies:
   - EE 🇪🇪 | @Raydikalx | 5971C2
   - EE 🇪🇪 | @Raydikalx | 3743DD
   - EE 🇪🇪 | @Raydikalx | 9A9E76
-  - EE 🇪🇪 | @Raydikalx | 679269
   - EE 🇪🇪 | @Raydikalx | 9978CA
   - EE 🇪🇪 | @Raydikalx | 021F9E
   - EE 🇪🇪 | @Raydikalx | 08358F
@@ -23802,7 +21064,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇦🇹 Австрия
+  name: 🇦🇹 Австрия авто
   proxies:
   - AT 🇦🇹 | @Raydikalx | EFE3AA
   - AT 🇦🇹 | @Raydikalx | 316300
@@ -23816,7 +21078,6 @@ proxy-groups:
   - AT 🇦🇹 | @Raydikalx | 25103F
   - AT 🇦🇹 | @Raydikalx | F9B5D5
   - AT 🇦🇹 | @Raydikalx | 88EA53
-  - AT 🇦🇹 | @Raydikalx | 1BFE45
   - AT 🇦🇹 | @Raydikalx | 3BBD66
   - AT 🇦🇹 | @Raydikalx | 0FFE7B
   - AT 🇦🇹 | @Raydikalx | 48BFC5
@@ -23842,9 +21103,8 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇮🇱 Израиль
+  name: 🇮🇱 Израиль авто
   proxies:
-  - IL 🇮🇱 | @Raydikalx | E4E584
   - IL 🇮🇱 | @Raydikalx | 27335F
   - IL 🇮🇱 | @Raydikalx | 89BD52
   - IL 🇮🇱 | @Raydikalx | B4AFFF
@@ -23859,7 +21119,7 @@ proxy-groups:
   - IL 🇮🇱 | @Raydikalx | 5BA849
   - IL 🇮🇱 | @Raydikalx | 802740
   - IL 🇮🇱 | @Raydikalx | ADD1EA
-  - IL 🇮🇱 | @Raydikalx | 0C2009
+  - IL 🇮🇱 | @Raydikalx | 5B2CB3
   - IL 🇮🇱 | @Raydikalx | 1A2FF9
   - IL 🇮🇱 | @Raydikalx | D85699
   - IL 🇮🇱 | @Raydikalx | 71EF1E
@@ -23882,7 +21142,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇲🇽 Мексика
+  name: 🇲🇽 Мексика авто
   proxies:
   - MX 🇲🇽 | @Raydikalx | BA6A20
   - MX 🇲🇽 | @Raydikalx | 9AD472
@@ -23892,7 +21152,7 @@ proxy-groups:
   - MX 🇲🇽 | @Raydikalx | 56DD11
   - MX 🇲🇽 | @Raydikalx | F1491C
   - MX 🇲🇽 | @Raydikalx | C2AEC6
-  - MX 🇲🇽 | @Raydikalx | F5E294
+  - MX 🇲🇽 | @Raydikalx | 586E48
   - MX 🇲🇽 | @Raydikalx | 1CE10D
   - MX 🇲🇽 | @Raydikalx | A4584C
   - MX 🇲🇽 | @Raydikalx | 34375D
@@ -23920,7 +21180,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇱🇻 Латвия
+  name: 🇱🇻 Латвия авто
   proxies:
   - LV 🇱🇻 | @Raydikalx | 47A9ED
   - LV 🇱🇻 | @Raydikalx | 04B41A
@@ -23956,7 +21216,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇷🇸 Сербия
+  name: 🇷🇸 Сербия авто
   proxies:
   - RS 🇷🇸 | @Raydikalx | 65176D
   - RS 🇷🇸 | @Raydikalx | CFB4C9
@@ -23973,7 +21233,7 @@ proxy-groups:
   - RS 🇷🇸 | @Raydikalx | 69CC64
   - RS 🇷🇸 | @Raydikalx | 2B102E
   - RS 🇷🇸 | @Raydikalx | 313159
-  - RS 🇷🇸 | @Raydikalx | 8C39D3
+  - RS 🇷🇸 | @Raydikalx | 9733A7
   - RS 🇷🇸 | @Raydikalx | 7367D4
   - RS 🇷🇸 | @Raydikalx | D6C5A4
   - RS 🇷🇸 | @Raydikalx | 6D592D
@@ -23991,41 +21251,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇧🇬 Болгария
-  proxies:
-  - BG 🇧🇬 | @Raydikalx | E49E09
-  - BG 🇧🇬 | @Raydikalx | BB4C98
-  - BG 🇧🇬 | @Raydikalx | C7D588
-  - BG 🇧🇬 | @Raydikalx | 042890
-  - BG 🇧🇬 | @Raydikalx | FDC086
-  - BG 🇧🇬 | @Raydikalx | 9CE3B0
-  - BG 🇧🇬 | @Raydikalx | BA830C
-  - BG 🇧🇬 | @Raydikalx | 23EFCC
-  - BG 🇧🇬 | @Raydikalx | 3B7AAD
-  - BG 🇧🇬 | @Raydikalx | DDFE76
-  - BG 🇧🇬 | @Raydikalx | 63560D
-  - BG 🇧🇬 | @Raydikalx | 9FB428
-  - BG 🇧🇬 | @Raydikalx | 32775C
-  - BG 🇧🇬 | @Raydikalx | D89B58
-  - BG 🇧🇬 | @Raydikalx | 02BB68
-  - BG 🇧🇬 | @Raydikalx | A7EFCE
-  - BG 🇧🇬 | @Raydikalx | 6CA6F2
-  - BG 🇧🇬 | @Raydikalx | 887AEA
-  - BG 🇧🇬 | @Raydikalx | FF3BE7
-  - BG 🇧🇬 | @Raydikalx | 927B16
-  - BG 🇧🇬 | @Raydikalx | A346E3
-  - BG 🇧🇬 | @Raydikalx | 1DA6B3
-  - BG 🇧🇬 | @Raydikalx | 824B52
-  - BG 🇧🇬 | @Raydikalx | 200CEA
-  - BG 🇧🇬 | @Raydikalx | FD4CF2
-  - BG 🇧🇬 | @Raydikalx | A4E696
-  - BG 🇧🇬 | @Raydikalx | BFD21F
-  - BG 🇧🇬 | @Raydikalx | 5D1461
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇰🇿 Казахстан
+  name: 🇰🇿 Казахстан авто
   proxies:
   - KZ 🇰🇿 | @Raydikalx | 863626
   - KZ 🇰🇿 | @Raydikalx | 3C299B
@@ -24058,37 +21284,40 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇮🇳 Индия
+  name: 🇧🇬 Болгария авто
   proxies:
-  - IN 🇮🇳 | @Raydikalx | 3D62B9
-  - IN 🇮🇳 | @Raydikalx | 0A66AE
-  - IN 🇮🇳 | @Raydikalx | 301BB8
-  - IN 🇮🇳 | @Raydikalx | 52BCB7
-  - IN 🇮🇳 | @Raydikalx | 1E941C
-  - IN 🇮🇳 | @Raydikalx | F320EA
-  - IN 🇮🇳 | @Raydikalx | 6D2E71
-  - IN 🇮🇳 | @Raydikalx | 3CE32C
-  - IN 🇮🇳 | @Raydikalx | 275164
-  - IN 🇮🇳 | @Raydikalx | 08E338
-  - IN 🇮🇳 | @Raydikalx | ABA085
-  - IN 🇮🇳 | @Raydikalx | C5F7CB
-  - IN 🇮🇳 | @Raydikalx | BD9A64
-  - IN 🇮🇳 | @Raydikalx | 20E130
-  - IN 🇮🇳 | @Raydikalx | E0B77B
-  - IN 🇮🇳 | @Raydikalx | 550CAF
-  - IN 🇮🇳 | @Raydikalx | 00E443
-  - IN 🇮🇳 | @Raydikalx | 7B883F
-  - IN 🇮🇳 | @Raydikalx | 5685A2
-  - IN 🇮🇳 | @Raydikalx | EBB46A
-  - IN 🇮🇳 | @Raydikalx | 1B53E5
-  - IN 🇮🇳 | @Raydikalx | A81724
-  - IN 🇮🇳 | @Raydikalx | CE7AA1
-  - IN 🇮🇳 | @Raydikalx | DE2F20
+  - BG 🇧🇬 | @Raydikalx | BB4C98
+  - BG 🇧🇬 | @Raydikalx | C7D588
+  - BG 🇧🇬 | @Raydikalx | 042890
+  - BG 🇧🇬 | @Raydikalx | FDC086
+  - BG 🇧🇬 | @Raydikalx | 9CE3B0
+  - BG 🇧🇬 | @Raydikalx | BA830C
+  - BG 🇧🇬 | @Raydikalx | 23EFCC
+  - BG 🇧🇬 | @Raydikalx | 3B7AAD
+  - BG 🇧🇬 | @Raydikalx | DDFE76
+  - BG 🇧🇬 | @Raydikalx | 63560D
+  - BG 🇧🇬 | @Raydikalx | 9FB428
+  - BG 🇧🇬 | @Raydikalx | B45EFB
+  - BG 🇧🇬 | @Raydikalx | D89B58
+  - BG 🇧🇬 | @Raydikalx | 02BB68
+  - BG 🇧🇬 | @Raydikalx | A7EFCE
+  - BG 🇧🇬 | @Raydikalx | 6CA6F2
+  - BG 🇧🇬 | @Raydikalx | 887AEA
+  - BG 🇧🇬 | @Raydikalx | FF3BE7
+  - BG 🇧🇬 | @Raydikalx | 927B16
+  - BG 🇧🇬 | @Raydikalx | A346E3
+  - BG 🇧🇬 | @Raydikalx | 1DA6B3
+  - BG 🇧🇬 | @Raydikalx | 824B52
+  - BG 🇧🇬 | @Raydikalx | 200CEA
+  - BG 🇧🇬 | @Raydikalx | FD4CF2
+  - BG 🇧🇬 | @Raydikalx | A4E696
+  - BG 🇧🇬 | @Raydikalx | BFD21F
+  - BG 🇧🇬 | @Raydikalx | 5D1461
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇹🇼 Тайвань
+  name: 🇹🇼 Тайвань авто
   proxies:
   - TW 🇹🇼 | @Raydikalx | 9AB371
   - TW 🇹🇼 | @Raydikalx | 16244C
@@ -24117,7 +21346,36 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇷🇴 Румыния
+  name: 🇮🇳 Индия авто
+  proxies:
+  - IN 🇮🇳 | @Raydikalx | 0A66AE
+  - IN 🇮🇳 | @Raydikalx | 301BB8
+  - IN 🇮🇳 | @Raydikalx | 52BCB7
+  - IN 🇮🇳 | @Raydikalx | 1E941C
+  - IN 🇮🇳 | @Raydikalx | F320EA
+  - IN 🇮🇳 | @Raydikalx | 6D2E71
+  - IN 🇮🇳 | @Raydikalx | 3CE32C
+  - IN 🇮🇳 | @Raydikalx | 275164
+  - IN 🇮🇳 | @Raydikalx | 08E338
+  - IN 🇮🇳 | @Raydikalx | ABA085
+  - IN 🇮🇳 | @Raydikalx | C5F7CB
+  - IN 🇮🇳 | @Raydikalx | BD9A64
+  - IN 🇮🇳 | @Raydikalx | 20E130
+  - IN 🇮🇳 | @Raydikalx | E0B77B
+  - IN 🇮🇳 | @Raydikalx | 550CAF
+  - IN 🇮🇳 | @Raydikalx | 00E443
+  - IN 🇮🇳 | @Raydikalx | 7B883F
+  - IN 🇮🇳 | @Raydikalx | 5685A2
+  - IN 🇮🇳 | @Raydikalx | EBB46A
+  - IN 🇮🇳 | @Raydikalx | 1B53E5
+  - IN 🇮🇳 | @Raydikalx | A81724
+  - IN 🇮🇳 | @Raydikalx | 1CEAE5
+  - IN 🇮🇳 | @Raydikalx | DE2F20
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇷🇴 Румыния авто
   proxies:
   - RO 🇷🇴 | @Raydikalx | 1B770D
   - RO 🇷🇴 | @Raydikalx | 73C6C6
@@ -24145,59 +21403,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇳🇴 Норвегия
-  proxies:
-  - NO 🇳🇴 | @Raydikalx | 3C0E8A
-  - NO 🇳🇴 | @Raydikalx | 8E8F2E
-  - NO 🇳🇴 | @Raydikalx | 05B394
-  - NO 🇳🇴 | @Raydikalx | 816671
-  - NO 🇳🇴 | @Raydikalx | 70CB42
-  - NO 🇳🇴 | @Raydikalx | 01EF5C
-  - NO 🇳🇴 | @Raydikalx | 8E045A
-  - NO 🇳🇴 | @Raydikalx | 79EC82
-  - NO 🇳🇴 | @Raydikalx | F6BB7E
-  - NO 🇳🇴 | @Raydikalx | B85B98
-  - NO 🇳🇴 | @Raydikalx | DEC383
-  - NO 🇳🇴 | @Raydikalx | A25388
-  - NO 🇳🇴 | @Raydikalx | 4C23A7
-  - NO 🇳🇴 | @Raydikalx | 28AEF7
-  - NO 🇳🇴 | @Raydikalx | F47551
-  - NO 🇳🇴 | @Raydikalx | AD770C
-  - NO 🇳🇴 | @Raydikalx | DF0536
-  - NO 🇳🇴 | @Raydikalx | 289D5F
-  - NO 🇳🇴 | @Raydikalx | 7C19C8
-  - NO 🇳🇴 | @Raydikalx | D10B7E
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇱🇹 Литва
-  proxies:
-  - LT 🇱🇹 | @Raydikalx | F61107
-  - LT 🇱🇹 | @Raydikalx | CB9299
-  - LT 🇱🇹 | @Raydikalx | CFAEDC
-  - LT 🇱🇹 | @Raydikalx | 5B350F
-  - LT 🇱🇹 | @Raydikalx | DC308B
-  - LT 🇱🇹 | @Raydikalx | D0CE2C
-  - LT 🇱🇹 | @Raydikalx | 191DB9
-  - LT 🇱🇹 | @Raydikalx | 7DD71F
-  - LT 🇱🇹 | @Raydikalx | 085403
-  - LT 🇱🇹 | @Raydikalx | 2395B6
-  - LT 🇱🇹 | @Raydikalx | A8A271
-  - LT 🇱🇹 | @Raydikalx | 90A7C8
-  - LT 🇱🇹 | @Raydikalx | CD8F6E
-  - LT 🇱🇹 | @Raydikalx | 80698D
-  - LT 🇱🇹 | @Raydikalx | 67B439
-  - LT 🇱🇹 | @Raydikalx | 3F6DAD
-  - LT 🇱🇹 | @Raydikalx | 1D4819
-  - LT 🇱🇹 | @Raydikalx | F2FA3F
-  - LT 🇱🇹 | @Raydikalx | 2714FC
-  - LT 🇱🇹 | @Raydikalx | 964B36
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇹🇭 Таиланд
+  name: 🇹🇭 Таиланд авто
   proxies:
   - TH 🇹🇭 | @Raydikalx | C53704
   - TH 🇹🇭 | @Raydikalx | 2373E1
@@ -24222,7 +21428,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇦🇺 Австралия
+  name: 🇦🇺 Австралия авто
   proxies:
   - AU 🇦🇺 | @Raydikalx | E58BD6
   - AU 🇦🇺 | @Raydikalx | 0B47D7
@@ -24240,62 +21446,64 @@ proxy-groups:
   - AU 🇦🇺 | @Raydikalx | 219224
   - AU 🇦🇺 | @Raydikalx | 45BDB9
   - AU 🇦🇺 | @Raydikalx | 1559DD
-  - AU 🇦🇺 | @Raydikalx | 05154B
+  - AU 🇦🇺 | @Raydikalx | 00D2E0
   - AU 🇦🇺 | @Raydikalx | 83D0D7
   - AU 🇦🇺 | @Raydikalx | 06EF3E
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇨🇿 Чехия
+  name: 🇱🇹 Литва авто
   proxies:
-  - CZ 🇨🇿 | @Raydikalx | 8F4945
-  - CZ 🇨🇿 | @Raydikalx | 4F829D
-  - CZ 🇨🇿 | @Raydikalx | 47EE93
-  - CZ 🇨🇿 | @Raydikalx | FC439E
-  - CZ 🇨🇿 | @Raydikalx | BEFE61
-  - CZ 🇨🇿 | @Raydikalx | C2351A
-  - CZ 🇨🇿 | @Raydikalx | 069004
-  - CZ 🇨🇿 | @Raydikalx | F568FC
-  - CZ 🇨🇿 | @Raydikalx | 45EAF8
-  - CZ 🇨🇿 | @Raydikalx | 2C9BD0
-  - CZ 🇨🇿 | @Raydikalx | 430936
-  - CZ 🇨🇿 | @Raydikalx | A23EE2
-  - CZ 🇨🇿 | @Raydikalx | 9178E7
-  - CZ 🇨🇿 | @Raydikalx | 17853C
-  - CZ 🇨🇿 | @Raydikalx | ED2DC7
-  - CZ 🇨🇿 | @Raydikalx | BE4CF0
-  - CZ 🇨🇿 | @Raydikalx | 3D6A3A
-  - CZ 🇨🇿 | @Raydikalx | 43EEC0
+  - LT 🇱🇹 | @Raydikalx | CB9299
+  - LT 🇱🇹 | @Raydikalx | CFAEDC
+  - LT 🇱🇹 | @Raydikalx | 5B350F
+  - LT 🇱🇹 | @Raydikalx | DC308B
+  - LT 🇱🇹 | @Raydikalx | D0CE2C
+  - LT 🇱🇹 | @Raydikalx | 191DB9
+  - LT 🇱🇹 | @Raydikalx | 7DD71F
+  - LT 🇱🇹 | @Raydikalx | 085403
+  - LT 🇱🇹 | @Raydikalx | 2395B6
+  - LT 🇱🇹 | @Raydikalx | A8A271
+  - LT 🇱🇹 | @Raydikalx | 90A7C8
+  - LT 🇱🇹 | @Raydikalx | CD8F6E
+  - LT 🇱🇹 | @Raydikalx | 80698D
+  - LT 🇱🇹 | @Raydikalx | 67B439
+  - LT 🇱🇹 | @Raydikalx | 3F6DAD
+  - LT 🇱🇹 | @Raydikalx | 1D4819
+  - LT 🇱🇹 | @Raydikalx | F2FA3F
+  - LT 🇱🇹 | @Raydikalx | 2714FC
+  - LT 🇱🇹 | @Raydikalx | 964B36
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇿🇦 ЮАР
+  name: 🇳🇴 Норвегия авто
   proxies:
-  - ZA 🇿🇦 | @Raydikalx | 7A77FD
-  - ZA 🇿🇦 | @Raydikalx | C87310
-  - ZA 🇿🇦 | @Raydikalx | EE34E4
-  - ZA 🇿🇦 | @Raydikalx | F1E030
-  - ZA 🇿🇦 | @Raydikalx | 655E27
-  - ZA 🇿🇦 | @Raydikalx | 4A412B
-  - ZA 🇿🇦 | @Raydikalx | 485402
-  - ZA 🇿🇦 | @Raydikalx | 227B68
-  - ZA 🇿🇦 | @Raydikalx | DBB37D
-  - ZA 🇿🇦 | @Raydikalx | 00DA69
-  - ZA 🇿🇦 | @Raydikalx | 6478D4
-  - ZA 🇿🇦 | @Raydikalx | D16A62
-  - ZA 🇿🇦 | @Raydikalx | EBA772
-  - ZA 🇿🇦 | @Raydikalx | 490361
-  - ZA 🇿🇦 | @Raydikalx | 282160
-  - ZA 🇿🇦 | @Raydikalx | BB69D2
-  - ZA 🇿🇦 | @Raydikalx | 664A3B
-  - ZA 🇿🇦 | @Raydikalx | D80655
+  - NO 🇳🇴 | @Raydikalx | 8E8F2E
+  - NO 🇳🇴 | @Raydikalx | 05B394
+  - NO 🇳🇴 | @Raydikalx | 816671
+  - NO 🇳🇴 | @Raydikalx | 11586C
+  - NO 🇳🇴 | @Raydikalx | 01EF5C
+  - NO 🇳🇴 | @Raydikalx | 8E045A
+  - NO 🇳🇴 | @Raydikalx | 79EC82
+  - NO 🇳🇴 | @Raydikalx | F6BB7E
+  - NO 🇳🇴 | @Raydikalx | B85B98
+  - NO 🇳🇴 | @Raydikalx | DEC383
+  - NO 🇳🇴 | @Raydikalx | A25388
+  - NO 🇳🇴 | @Raydikalx | 4C23A7
+  - NO 🇳🇴 | @Raydikalx | 28AEF7
+  - NO 🇳🇴 | @Raydikalx | F47551
+  - NO 🇳🇴 | @Raydikalx | AD770C
+  - NO 🇳🇴 | @Raydikalx | DF0536
+  - NO 🇳🇴 | @Raydikalx | 289D5F
+  - NO 🇳🇴 | @Raydikalx | 7C19C8
+  - NO 🇳🇴 | @Raydikalx | D10B7E
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇮🇩 Индонезия
+  name: 🇮🇩 Индонезия авто
   proxies:
   - ID 🇮🇩 | @Raydikalx | 661DD0
   - ID 🇮🇩 | @Raydikalx | 49126A
@@ -24319,7 +21527,30 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇲🇩 Молдова
+  name: 🇨🇿 Чехия авто
+  proxies:
+  - CZ 🇨🇿 | @Raydikalx | 8F4945
+  - CZ 🇨🇿 | @Raydikalx | 4F829D
+  - CZ 🇨🇿 | @Raydikalx | FC439E
+  - CZ 🇨🇿 | @Raydikalx | BEFE61
+  - CZ 🇨🇿 | @Raydikalx | C2351A
+  - CZ 🇨🇿 | @Raydikalx | 069004
+  - CZ 🇨🇿 | @Raydikalx | F568FC
+  - CZ 🇨🇿 | @Raydikalx | 45EAF8
+  - CZ 🇨🇿 | @Raydikalx | 2C9BD0
+  - CZ 🇨🇿 | @Raydikalx | 430936
+  - CZ 🇨🇿 | @Raydikalx | A23EE2
+  - CZ 🇨🇿 | @Raydikalx | 9178E7
+  - CZ 🇨🇿 | @Raydikalx | 17853C
+  - CZ 🇨🇿 | @Raydikalx | ED2DC7
+  - CZ 🇨🇿 | @Raydikalx | BE4CF0
+  - CZ 🇨🇿 | @Raydikalx | 3D6A3A
+  - CZ 🇨🇿 | @Raydikalx | 43EEC0
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇲🇩 Молдова авто
   proxies:
   - MD 🇲🇩 | @Raydikalx | 34979C
   - MD 🇲🇩 | @Raydikalx | 1DD9D7
@@ -24327,7 +21558,7 @@ proxy-groups:
   - MD 🇲🇩 | @Raydikalx | A8DBF1
   - MD 🇲🇩 | @Raydikalx | F99F72
   - MD 🇲🇩 | @Raydikalx | 81B1AB
-  - MD 🇲🇩 | @Raydikalx | D790E1
+  - MD 🇲🇩 | @Raydikalx | 6953DD
   - MD 🇲🇩 | @Raydikalx | 9172E1
   - MD 🇲🇩 | @Raydikalx | 6DC24B
   - MD 🇲🇩 | @Raydikalx | 8E8E61
@@ -24342,27 +21573,30 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇺🇦 Украина
+  name: 🇿🇦 ЮАР авто
   proxies:
-  - UA 🇺🇦 | @Raydikalx | 60F3CD
-  - UA 🇺🇦 | @Raydikalx | 19AF12
-  - UA 🇺🇦 | @Raydikalx | 02804A
-  - UA 🇺🇦 | @Raydikalx | 1FCA8C
-  - UA 🇺🇦 | @Raydikalx | ED5606
-  - UA 🇺🇦 | @Raydikalx | ED45F0
-  - UA 🇺🇦 | @Raydikalx | 1F1EF2
-  - UA 🇺🇦 | @Raydikalx | F47751
-  - UA 🇺🇦 | @Raydikalx | 3550C8
-  - UA 🇺🇦 | @Raydikalx | FC878A
-  - UA 🇺🇦 | @Raydikalx | 1251DE
-  - UA 🇺🇦 | @Raydikalx | 32D22C
-  - UA 🇺🇦 | @Raydikalx | 7CBC17
-  - UA 🇺🇦 | @Raydikalx | 55ED91
+  - ZA 🇿🇦 | @Raydikalx | C87310
+  - ZA 🇿🇦 | @Raydikalx | EE34E4
+  - ZA 🇿🇦 | @Raydikalx | F1E030
+  - ZA 🇿🇦 | @Raydikalx | 655E27
+  - ZA 🇿🇦 | @Raydikalx | 4A412B
+  - ZA 🇿🇦 | @Raydikalx | 485402
+  - ZA 🇿🇦 | @Raydikalx | 227B68
+  - ZA 🇿🇦 | @Raydikalx | DBB37D
+  - ZA 🇿🇦 | @Raydikalx | 00DA69
+  - ZA 🇿🇦 | @Raydikalx | 6478D4
+  - ZA 🇿🇦 | @Raydikalx | D16A62
+  - ZA 🇿🇦 | @Raydikalx | EBA772
+  - ZA 🇿🇦 | @Raydikalx | 490361
+  - ZA 🇿🇦 | @Raydikalx | 282160
+  - ZA 🇿🇦 | @Raydikalx | BB69D2
+  - ZA 🇿🇦 | @Raydikalx | 664A3B
+  - ZA 🇿🇦 | @Raydikalx | D80655
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇸🇰 Словакия
+  name: 🇸🇰 Словакия авто
   proxies:
   - SK 🇸🇰 | @Raydikalx | F441C5
   - SK 🇸🇰 | @Raydikalx | DCFABD
@@ -24382,9 +21616,8 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇳🇿 Новая Зеландия
+  name: 🇳🇿 Новая Зеландия авто
   proxies:
-  - NZ 🇳🇿 | @Raydikalx | 112D94
   - NZ 🇳🇿 | @Raydikalx | 8319D8
   - NZ 🇳🇿 | @Raydikalx | 9B4786
   - NZ 🇳🇿 | @Raydikalx | 76C48F
@@ -24401,26 +21634,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇱🇺 Люксембург
-  proxies:
-  - LU 🇱🇺 | @Raydikalx | 99AE26
-  - LU 🇱🇺 | @Raydikalx | 114C3C
-  - LU 🇱🇺 | @Raydikalx | 9B4C2E
-  - LU 🇱🇺 | @Raydikalx | B4EC94
-  - LU 🇱🇺 | @Raydikalx | 401FB0
-  - LU 🇱🇺 | @Raydikalx | 85BF5C
-  - LU 🇱🇺 | @Raydikalx | 6CE111
-  - LU 🇱🇺 | @Raydikalx | B5FD8A
-  - LU 🇱🇺 | @Raydikalx | E4B667
-  - LU 🇱🇺 | @Raydikalx | 0B386F
-  - LU 🇱🇺 | @Raydikalx | F3BE25
-  - LU 🇱🇺 | @Raydikalx | 942AA9
-  - LU 🇱🇺 | @Raydikalx | 42D517
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇦🇪 ОАЭ
+  name: 🇦🇪 ОАЭ авто
   proxies:
   - AE 🇦🇪 | @Raydikalx | 978D6C
   - AE 🇦🇪 | @Raydikalx | A97C19
@@ -24438,7 +21652,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇻🇳 Вьетнам
+  name: 🇻🇳 Вьетнам авто
   proxies:
   - VN 🇻🇳 | @Raydikalx | 97605A
   - VN 🇻🇳 | @Raydikalx | 976C26
@@ -24455,7 +21669,41 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇱🇰 Шри-Ланка
+  name: 🇱🇺 Люксембург авто
+  proxies:
+  - LU 🇱🇺 | @Raydikalx | 114C3C
+  - LU 🇱🇺 | @Raydikalx | B4EC94
+  - LU 🇱🇺 | @Raydikalx | 401FB0
+  - LU 🇱🇺 | @Raydikalx | 85BF5C
+  - LU 🇱🇺 | @Raydikalx | 6CE111
+  - LU 🇱🇺 | @Raydikalx | B5FD8A
+  - LU 🇱🇺 | @Raydikalx | E4B667
+  - LU 🇱🇺 | @Raydikalx | 0B386F
+  - LU 🇱🇺 | @Raydikalx | F3BE25
+  - LU 🇱🇺 | @Raydikalx | 942AA9
+  - LU 🇱🇺 | @Raydikalx | 42D517
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇺🇦 Украина авто
+  proxies:
+  - UA 🇺🇦 | @Raydikalx | 02804A
+  - UA 🇺🇦 | @Raydikalx | 1FCA8C
+  - UA 🇺🇦 | @Raydikalx | ED5606
+  - UA 🇺🇦 | @Raydikalx | ED45F0
+  - UA 🇺🇦 | @Raydikalx | F47751
+  - UA 🇺🇦 | @Raydikalx | 3550C8
+  - UA 🇺🇦 | @Raydikalx | FC878A
+  - UA 🇺🇦 | @Raydikalx | 1251DE
+  - UA 🇺🇦 | @Raydikalx | 32D22C
+  - UA 🇺🇦 | @Raydikalx | 7CBC17
+  - UA 🇺🇦 | @Raydikalx | 55ED91
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇱🇰 Шри-Ланка авто
   proxies:
   - LK 🇱🇰 | @Raydikalx | D15622
   - LK 🇱🇰 | @Raydikalx | EB3825
@@ -24472,7 +21720,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇲🇾 Малайзия
+  name: 🇲🇾 Малайзия авто
   proxies:
   - MY 🇲🇾 | @Raydikalx | 7E8EC6
   - MY 🇲🇾 | @Raydikalx | 07446A
@@ -24488,23 +21736,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇮🇸 Исландия
-  proxies:
-  - IS 🇮🇸 | @Raydikalx | 95BA77
-  - IS 🇮🇸 | @Raydikalx | B5BB46
-  - IS 🇮🇸 | @Raydikalx | 68B964
-  - IS 🇮🇸 | @Raydikalx | CB9383
-  - IS 🇮🇸 | @Raydikalx | 25D206
-  - IS 🇮🇸 | @Raydikalx | 685DB2
-  - IS 🇮🇸 | @Raydikalx | F12E14
-  - IS 🇮🇸 | @Raydikalx | 4BCE75
-  - IS 🇮🇸 | @Raydikalx | 01C3C1
-  - IS 🇮🇸 | @Raydikalx | 2E7B41
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇵🇹 Португалия
+  name: 🇵🇹 Португалия авто
   proxies:
   - PT 🇵🇹 | @Raydikalx | 29A1F3
   - PT 🇵🇹 | @Raydikalx | EB316B
@@ -24520,7 +21752,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇳🇬 Нигерия
+  name: 🇳🇬 Нигерия авто
   proxies:
   - NG 🇳🇬 | @Raydikalx | 6407C4
   - NG 🇳🇬 | @Raydikalx | 955D4E
@@ -24536,22 +21768,38 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇨🇴 Колумбия
+  name: 🇭🇷 Хорватия авто
   proxies:
-  - CO 🇨🇴 | @Raydikalx | 4818AB
-  - CO 🇨🇴 | @Raydikalx | 78A2C7
-  - CO 🇨🇴 | @Raydikalx | 3162DE
-  - CO 🇨🇴 | @Raydikalx | A6964E
-  - CO 🇨🇴 | @Raydikalx | CD92FF
-  - CO 🇨🇴 | @Raydikalx | 7E0CC2
-  - CO 🇨🇴 | @Raydikalx | 2AAC73
-  - CO 🇨🇴 | @Raydikalx | 883063
-  - CO 🇨🇴 | @Raydikalx | 28FEAC
+  - HR 🇭🇷 | @Raydikalx | D67D82
+  - HR 🇭🇷 | @Raydikalx | FEE7AD
+  - HR 🇭🇷 | @Raydikalx | 863D1E
+  - HR 🇭🇷 | @Raydikalx | E41D44
+  - HR 🇭🇷 | @Raydikalx | 093235
+  - HR 🇭🇷 | @Raydikalx | 4B7272
+  - HR 🇭🇷 | @Raydikalx | 739D25
+  - HR 🇭🇷 | @Raydikalx | 229A1A
+  - HR 🇭🇷 | @Raydikalx | 143C5E
+  - HR 🇭🇷 | @Raydikalx | 9E7452
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇹🇲 Туркменистан
+  name: 🇮🇸 Исландия авто
+  proxies:
+  - IS 🇮🇸 | @Raydikalx | B5BB46
+  - IS 🇮🇸 | @Raydikalx | 68B964
+  - IS 🇮🇸 | @Raydikalx | CB9383
+  - IS 🇮🇸 | @Raydikalx | 25D206
+  - IS 🇮🇸 | @Raydikalx | 685DB2
+  - IS 🇮🇸 | @Raydikalx | F12E14
+  - IS 🇮🇸 | @Raydikalx | 4BCE75
+  - IS 🇮🇸 | @Raydikalx | 01C3C1
+  - IS 🇮🇸 | @Raydikalx | 2E7B41
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇹🇲 Туркменистан авто
   proxies:
   - TM 🇹🇲 | @Raydikalx | 045443
   - TM 🇹🇲 | @Raydikalx | 8BA33C
@@ -24566,7 +21814,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇵🇭 Филиппины
+  name: 🇵🇭 Филиппины авто
   proxies:
   - PH 🇵🇭 | @Raydikalx | 9C0F09
   - PH 🇵🇭 | @Raydikalx | 8A7659
@@ -24581,22 +21829,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇭🇷 Хорватия
-  proxies:
-  - HR 🇭🇷 | @Raydikalx | D67D82
-  - HR 🇭🇷 | @Raydikalx | FEE7AD
-  - HR 🇭🇷 | @Raydikalx | E41D44
-  - HR 🇭🇷 | @Raydikalx | A9A4B0
-  - HR 🇭🇷 | @Raydikalx | 4B7272
-  - HR 🇭🇷 | @Raydikalx | 739D25
-  - HR 🇭🇷 | @Raydikalx | 229A1A
-  - HR 🇭🇷 | @Raydikalx | 143C5E
-  - HR 🇭🇷 | @Raydikalx | 9E7452
-  tolerance: 50
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-- interval: 180
-  name: 🇪🇬 Египет
+  name: 🇪🇬 Египет авто
   proxies:
   - EG 🇪🇬 | @Raydikalx | 4FCFA2
   - EG 🇪🇬 | @Raydikalx | 3FC0A1
@@ -24611,25 +21844,25 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇹🇯 Таджикистан
+  name: 🇨🇴 Колумбия авто
   proxies:
-  - TJ 🇹🇯 | @Raydikalx | 917366
-  - TJ 🇹🇯 | @Raydikalx | 1CB107
-  - TJ 🇹🇯 | @Raydikalx | 90D280
-  - TJ 🇹🇯 | @Raydikalx | DE90F9
-  - TJ 🇹🇯 | @Raydikalx | B2EF9C
-  - TJ 🇹🇯 | @Raydikalx | AACC33
-  - TJ 🇹🇯 | @Raydikalx | D5C1F1
-  - TJ 🇹🇯 | @Raydikalx | 8F6AAC
+  - CO 🇨🇴 | @Raydikalx | 4818AB
+  - CO 🇨🇴 | @Raydikalx | 78A2C7
+  - CO 🇨🇴 | @Raydikalx | A6964E
+  - CO 🇨🇴 | @Raydikalx | CD92FF
+  - CO 🇨🇴 | @Raydikalx | 7E0CC2
+  - CO 🇨🇴 | @Raydikalx | 2AAC73
+  - CO 🇨🇴 | @Raydikalx | 883063
+  - CO 🇨🇴 | @Raydikalx | 28FEAC
   tolerance: 50
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇬🇷 Греция
+  name: 🇬🇷 Греция авто
   proxies:
   - GR 🇬🇷 | @Raydikalx | F0309F
   - GR 🇬🇷 | @Raydikalx | 5DEA48
-  - GR 🇬🇷 | @Raydikalx | 4693D1
+  - GR 🇬🇷 | @Raydikalx | D450AA
   - GR 🇬🇷 | @Raydikalx | 1A762C
   - GR 🇬🇷 | @Raydikalx | C82D7F
   - GR 🇬🇷 | @Raydikalx | EEF8E4
@@ -24639,7 +21872,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇭🇺 Венгрия
+  name: 🇭🇺 Венгрия авто
   proxies:
   - HU 🇭🇺 | @Raydikalx | 5C1081
   - HU 🇭🇺 | @Raydikalx | 0F3AD2
@@ -24653,7 +21886,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇩🇰 Дания
+  name: 🇩🇰 Дания авто
   proxies:
   - DK 🇩🇰 | @Raydikalx | BC59F0
   - DK 🇩🇰 | @Raydikalx | 47A3C1
@@ -24667,7 +21900,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇳🇵 Непал
+  name: 🇳🇵 Непал авто
   proxies:
   - NP 🇳🇵 | @Raydikalx | 93DEC4
   - NP 🇳🇵 | @Raydikalx | E2E1F8
@@ -24680,7 +21913,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇰🇭 Камбоджа
+  name: 🇰🇭 Камбоджа авто
   proxies:
   - KH 🇰🇭 | @Raydikalx | 25CC4C
   - KH 🇰🇭 | @Raydikalx | B0163D
@@ -24693,7 +21926,20 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇦🇱 Албания
+  name: 🇹🇯 Таджикистан авто
+  proxies:
+  - TJ 🇹🇯 | @Raydikalx | 1CB107
+  - TJ 🇹🇯 | @Raydikalx | 90D280
+  - TJ 🇹🇯 | @Raydikalx | DE90F9
+  - TJ 🇹🇯 | @Raydikalx | B2EF9C
+  - TJ 🇹🇯 | @Raydikalx | AACC33
+  - TJ 🇹🇯 | @Raydikalx | D5C1F1
+  - TJ 🇹🇯 | @Raydikalx | 8F6AAC
+  tolerance: 50
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+- interval: 180
+  name: 🇦🇱 Албания авто
   proxies:
   - AL 🇦🇱 | @Raydikalx | 857FC7
   - AL 🇦🇱 | @Raydikalx | 0F70D9
@@ -24706,7 +21952,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇦🇷 Аргентина
+  name: 🇦🇷 Аргентина авто
   proxies:
   - AR 🇦🇷 | @Raydikalx | 11F19C
   - AR 🇦🇷 | @Raydikalx | 52B663
@@ -24718,7 +21964,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
 - interval: 180
-  name: 🇧🇾 Беларусь
+  name: 🇧🇾 Беларусь авто
   proxies:
   - BY 🇧🇾 | @Raydikalx | 762E04
   - BY 🇧🇾 | @Raydikalx | 7C5741
