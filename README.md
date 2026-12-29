@@ -1,43 +1,45 @@
 # 🚀 happ-auto-vpn — авто-группы VPN для Happ / Hiddify
 
-Профиль (sing-box JSON) с **автовыбором серверов**: главный селектор, группа
-«⚡ Автовыбор» и отдельные url-test группы по каждой стране
-(🇺🇸 Америка, 🇩🇪 Германия, 🇫🇮 Финляндия …). Каждая группа сама держит
-самый быстрый рабочий сервер.
+Профиль с **автовыбором серверов**: главный селектор «🚀 VPN», группа
+«⚡ Автовыбор» и пострановые url-test группы (🇺🇸 Америка, 🇩🇪 Германия,
+🇫🇮 Финляндия …). Каждая группа сама держит самый быстрый рабочий сервер.
 
-## Ссылка для импорта в Happ / Hiddify
+## Ссылки для импорта
 
-```
-https://raw.githubusercontent.com/ladno-56/happ-auto-vpn/main/profile.json
-```
+| Файл | jsDelivr (рекомендуется) | raw GitHub |
+| --- | --- | --- |
+| **JSON-профиль с группами** | `https://cdn.jsdelivr.net/gh/ladno-56/happ-auto-vpn@main/profile.json` | `https://raw.githubusercontent.com/ladno-56/happ-auto-vpn/main/profile.json` |
+| **Clash-версия с группами** | `https://cdn.jsdelivr.net/gh/ladno-56/happ-auto-vpn@main/clash.yaml` | `https://raw.githubusercontent.com/ladno-56/happ-auto-vpn/main/clash.yaml` |
+| **Тест: 6 серверов** | `https://cdn.jsdelivr.net/gh/ladno-56/happ-auto-vpn@main/test.txt` | `https://raw.githubusercontent.com/ladno-56/happ-auto-vpn/main/test.txt` |
 
-Запасная (CDN jsDelivr):
+> 💡 Для Happ важнее **jsDelivr**-вариант: raw.githubusercontent отдаёт
+> JSON с заголовком `Content-Type: text/plain`, из-за чего Happ может
+> принять профиль за обычный текст и скормить ядру Xray. jsDelivr отдаёт
+> честный `application/json`.
 
-```
-https://cdn.jsdelivr.net/gh/ladno-56/happ-auto-vpn@main/profile.json
-```
-
-**Как добавить:** Happ → меню профилей «+» → *Добавить профиль из буфера
-обмена / по ссылке* → вставить ссылку. Или открыть ссылку на телефоне —
-Happ спросит подтверждение импорта.
+**Как добавить:** Happ → «+» → *Добавить профиль по ссылке / из буфера
+обмена* → вставить ссылку.
 
 ## Как это работает
 
-- Ноды берутся из [0xRadikal/Free-v2ray-Configs](https://github.com/0xRadikal/Free-v2ray-Configs)
-  (~8000 публичных VLESS / VMess / Trojan / Shadowsocks / Hysteria2 конфигов,
-  проверенных реальными HTTP-запросами через прокси).
+- Ноды: [0xRadikal/Free-v2ray-Configs](https://github.com/0xRadikal/Free-v2ray-Configs)
+  (~8000 публичных VLESS / VMess / Trojan / Shadowsocks / Hysteria2, проверенных
+  реальными HTTP-запросами через прокси).
 - `build.py` оставляет до 60 нод на страну и строит:
   - **🚀 VPN** — главный селектор;
   - **⚡ Автовыбор** — 150 лучших нод из всех стран, автопереключение по пингу;
-  - **пострановые группы** — url-test внутри каждой страны (интервал 3 мин).
-- GitHub Actions пересобирает профиль **каждые 6 часов**.
+  - **пострановые группы** — url-test внутри каждой страны (раз в 3 минуты).
+- `profile.json` проверяется настоящим бинарником sing-box при сборке.
+- GitHub Actions пересобирает всё **каждые 6 часов**.
 
 ## Файлы
 
 | Файл | Назначение |
 | --- | --- |
-| `profile.json` | готовый профиль для импорта |
-| `build.py` | сборщик профиля из upstream-подписки |
+| `profile.json` | sing-box JSON профиль с группами (Hiddify / Happ) |
+| `clash.yaml` | Clash/Mihomo версия тех же групп |
+| `test.txt` | base64-подписка из 6 share-ссылок для проверки импорта |
+| `build.py` | сборщик всех трёх файлов |
 | `.github/workflows/build.yml` | авто-пересборка каждые 6 часов |
 
 > ⚠️ Публичные ноды — это «безлимитный щит»: для анонимности считайте их
